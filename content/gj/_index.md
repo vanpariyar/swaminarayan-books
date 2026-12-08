@@ -1,0 +1,25 @@
+---
+title: "સ્વામિનારાયણ પુસ્તકો"
+layout: hextra-home
+---
+
+{{< hextra/hero-headline >}}
+  સ્વામિનારાયણ પુસ્તકો
+{{< /hextra/hero-headline >}}
+
+<div class="hx:mt-4 hx:mb-6">
+{{< hextra/hero-subtitle >}}
+  ભગવાન શ્રી સ્વામિનારાયણનાં પવિત્ર શાસ્ત્રો — ભક્તચિંતામણિ, વચનામૃત અને હરિ સ્મૃતિનો ડિજિટલ સંગ્રહ.
+{{< /hextra/hero-subtitle >}}
+</div>
+
+<div class="hx:mb-8 hx:flex hx:flex-wrap hx:gap-3">
+  {{< hextra/hero-button text="ભક્તચિંતામણિ વાંચો" link="bhakta-chintamani" >}}
+  {{< hextra/hero-button text="English Transliteration" link="en/bhakta-chintamani" >}}
+</div>
+
+{{< cards >}}
+  {{< card link="bhakta-chintamani" title="ભક્તચિંતામણિ (૧૬૪ પ્રકરણ)" subtitle="સદ્ગુરુ નિષ્કુળાનંદ સ્વામી વિરચિત — દરેક પ્રકરણ સ્વતંત્ર લેખ રૂપે, ગુજરાતી અને અંગ્રેજી (IAST) શોધ સાથે." icon="book-open" >}}
+  {{< card link="vachnamrut" title="વચનામૃત (૨૬૨ વચનામૃત)" subtitle="ભગવાન શ્રી સ્વામિનારાયણનાં નવેય પ્રકરણનાં ૨૬૨ વચનામૃત, પરથારો તથા ખગોળ-ભૂગોળ સહિત." icon="document-text" >}}
+  {{< card link="hari-smruti" title="હરિ સ્મૃતિ (૭ ચિંતામણિ)" subtitle="સદ્ગુરુ નિષ્કુળાનંદ મુનિ વિરચિત — સાતેય ચિંતામણિ ગુજરાતી અને અંગ્રેજી (IAST) માં." icon="sparkles" >}}
+{{< /cards >}}

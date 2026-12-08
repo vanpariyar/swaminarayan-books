@@ -1,0 +1,14 @@
+---
+title: "Gaḍhaḍā Antya 30 | Pāñc vārtānā anusandhānanuṁ"
+linkTitle: "30. Pāñc vārtānā anusandhānanuṁ"
+description: "Saṁvat 1885nā poṣ sudi 15 pūnamane divas Śrījī Mahārāj śrīgaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ane sarva śvet vastra dhāraṇ kary"
+weight: 30
+---
+
+Saṁvat 1885nā poṣ sudi 15 pūnamane divas Śrījī Mahārāj śrīgaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī Mahārāj bolyā je, “amārā manamāṁ ā be vārtā game che ne tyāṁ man aṭake che. temāṁ ek to jene em hoy je, "ek caitanyanā tejano rāśi che ne tenā madhyane viśe śrīpuruṣottam bhagavānanī mūrti sadā virājamān che,' evo dṛḍh niścay hoy ane te bhagavānanī upāsanābhakti karato hoy te vāt game; paṇ kevaḷ caitanya tejane mānato hoy ne tenī upāsanā karato hoy ne bhagavānane sadā sākār na mānato hoy ne tenī upāsanā na karato hoy to te na game ane bījuṁ em je, evā je bhagavān tene arthe je tapane karato hoy tathā yogane sādhato hoy tathā pañcaviṣayanā abhāvane karato hoy tathā vairāgyavān hoy ityādik je je sādhan te bhagavānanī prasannatāne arthe nirdambhapaṇe kare te game ane evāne dekhīne amāruṁ man rājī thāy che je, "ene śābāś che je e āvī rīte varte che.”
+
+Ane vaḷī ā pāñc vārtānuṁ amāre nitye nirantar anusandhān rahe che. temāṁ ek to em je, āpaṇe ā dehane mūkīne jarūr marī javuṁ che ne teno vilamb nathī jaṇāto, e to em ja niścay jaṇāy che je, "ā ghaḍī, ā kṣaṇamāṁ āpaṇe maravuṁ che.' ne sukh-Duḥkh, rājīpo-Kurājīpo sarva kriyāmāṁ evī rīte varte che; evo vairāgya kahyo ane bījuṁ em je, āpaṇe marīśuṁ temāṁ āṭaluṁ kām to āpaṇe karyuṁ che ne āṭaluṁ bākī che te karavuṁ che, evuṁ nirantar anusandhān rahe che ane trījuṁ em je, amārā manamāṁ pañcaviṣayanī vāsanā ṭaḷī gai che ke nathī ṭaḷī ? ane em jāṇuṁ chuṁ je, ṭaḷī to gai che tyāre te te viṣayanī je kriyā te kem thāy che ? tyāre rakhe na ṭaḷī hoy ? em aṇaviśvāsanuṁ nirantar anusandhān rahe che ane cothuṁ em je, Muktānand Svāmī ādik moṭā moṭā sādhu tathā bījā paṇ moṭā moṭā haribhakta e je sarva che tene pañcaviṣayanī vāsanā ṭaḷī gai che ke nahi? ane ānī vāsanā ṭaḷī che ne āne ānī nathī ṭaḷī,em sarvenā hṛday sāmuṁ joyā karavuṁ em anusandhān rahe che ane pāñcamuṁ em je, jo huṁ mārā manane udāsī karavā lāguṁ to koṇ jāṇe kyāṁy jatuṁ rahevāy ne deh paḍī jāy. māṭe em jāṇīe chīe je, "manane udāsī na karavuṁ.' kem je, bhalā amāre yoge karīne ā sarve bāi-Bhāi, paramahaṁs rājīpe beṭhāṁ bhagavadbhakti kare che to e ṭhīk che. ane bhagavadbhaktine karatā dekhīne manamāṁ bahu rājīpo thāy che je, marī to sarvene javuṁ che paṇ āvī rīte Bhakti karavī e ja jīvyāno moṭo lābh che, em nirantar anusandhān rahe che.” evī rīte śrījīmahārāje potānā bhaktanī śikṣāne arthe potānuṁ vartan laine vārtā karī ne pote to sākṣāt śrīpuruṣottamanārāyaṇ che.
+
+> *|| Iti vacanāmṛtam ||30||253||*

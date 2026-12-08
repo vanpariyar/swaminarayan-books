@@ -1,0 +1,154 @@
+baseURL: "https://vanpariyar.in/swaminarayan-books/"
+title: "Swaminarayan Books"
+theme: hextra
+
+enableRobotsTXT: true
+enableGitInfo: false
+enableEmoji: true
+
+defaultContentLanguage: gj
+defaultContentLanguageInSubdir: false
+
+outputs:
+  home: [html]
+  page: [html]
+  section: [html, rss]
+
+services:
+  googleAnalytics:
+    ID: "G-297161724"
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+
+module:
+  hugoVersion:
+    extended: true
+    min: "0.146.0"
+  mounts:
+    - source: assets
+      target: assets
+    - source: static
+      target: static
+    - source: node_modules/flexsearch/dist
+      target: assets/js/vendor/flexsearch
+
+languages:
+  gj:
+    languageName: ગુજરાતી
+    languageCode: gu-IN
+    contentDir: content/gj
+    weight: 1
+    title: સ્વામિનારાયણ પુસ્તકો
+    params:
+      navbar:
+        displayTitle: true
+        displayLogo: false
+    menu:
+      main:
+        - name: ભક્તચિંતામણિ
+          pageRef: /bhakta-chintamani
+          weight: 10
+        - name: વચનામૃત
+          pageRef: /vachnamrut
+          weight: 20
+        - name: હરિ સ્મૃતિ
+          pageRef: /hari-smruti
+          weight: 30
+        - name: Search
+          weight: 40
+          params:
+            type: search
+        - name: Language
+          weight: 50
+          params:
+            type: language-switch
+            label: true
+        - name: Theme
+          weight: 60
+          params:
+            type: theme-toggle
+        - name: GitHub
+          url: "https://github.com/vanpariyar/swaminarayan-books"
+          weight: 70
+          params:
+            icon: github
+
+  en:
+    languageName: English
+    languageCode: en-US
+    contentDir: content/en
+    weight: 2
+    title: Swaminarayan Books
+    params:
+      navbar:
+        displayTitle: true
+        displayLogo: false
+    menu:
+      main:
+        - name: Bhakta Chintamani
+          pageRef: /bhakta-chintamani
+          weight: 10
+        - name: Vachnamrut
+          pageRef: /vachnamrut
+          weight: 20
+        - name: Hari Smruti
+          pageRef: /hari-smruti
+          weight: 30
+        - name: Search
+          weight: 40
+          params:
+            type: search
+        - name: Language
+          weight: 50
+          params:
+            type: language-switch
+            label: true
+        - name: Theme
+          weight: 60
+          params:
+            type: theme-toggle
+        - name: GitHub
+          url: "https://github.com/vanpariyar/swaminarayan-books"
+          weight: 70
+          params:
+            icon: github
+
+params:
+  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, and Vachnamrut in Gujarati and English transliteration."
+  googleAdsense: "ca-pub-5659963957549282"
+  googleAdSlot: "XXXXXXXXXX" # Replace with your numeric AdSense ad-slot ID
+
+  navbar:
+    displayTitle: true
+    displayLogo: false
+
+  page:
+    width: normal
+    displayPagination: true
+
+  theme:
+    default: system
+    displayToggle: true
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+      base: local
+      js: "js/vendor/flexsearch/flexsearch.bundle.min.js"
+      maxPageResults: 25
+      maxSectionResults: 10
+
+  footer:
+    displayCopyright: true
+    displayPoweredBy: true
+
+  editURL:
+    enable: false

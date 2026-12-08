@@ -1,0 +1,16 @@
+---
+title: "Gaḍhaḍā Madhya 26 | Bhaktimāṁ ataṁ rāy karatā ātmajñānādikane pāchā pāḍavānuṁ"
+linkTitle: "26. Bhaktimāṁ ataṁ rāy karatā ātmajñānādikane pāchā pāḍavānuṁ"
+description: "Saṁvat 1879nā bhādaravā sudi 11 ekādaśīne divas rātrine same Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandiranī āgaḷ virājamān hatā ne sarv"
+weight: 26
+---
+
+Saṁvat 1879nā bhādaravā sudi 11 ekādaśīne divas rātrine same Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandiranī āgaḷ virājamān hatā ne sarva śvet vastra dhāraṇ karyāṁ hatāṁ ane potānā mukhāravindanī āgaḷ paramahaṁs tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī Mahārāj bolyā je, “je bhagavānano bhakta hoy tene to bhagavānane tathā bhagavānanā bhaktane je na gamatuṁ hoy te na ja karavuṁ ane parameśvarane bhajyāmāṁ antarāy karatā hoy ne te potānāṁ sagāṁvahālāṁ hoy teno paṇ tyāg karavo ane bhagavānane na game evo koik potāno svabhāv hoy to teno paṇ śatrunī peṭhe tyāg karavo paṇ bhagavānathī je vimukh hoy teno pakṣa levo nahi, jem bharatajīe potānī mātāno pakṣa na līdho, ane bhagavānano bhakta hoy tene to sauthī viśeṣe potāmāṁ ja avaguṇ bhāse ane je bījāmāṁ avaguṇ jue ane potāmāṁ guṇ paraṭhe te to satsaṅgī che to paṇ ardho vimukh che ane bhagavānanā bhaktane to bhagavānanī Bhakti karatā ātmajñān tathā vairāgya tathā Dharma te jo antarāy karatāṁ hoy to tene paṇ pāchā pāḍīne bhagavānanī bhaktinuṁ ja mukhyapaṇaṁ rākhavuṁ ane jo bhaktine viṣe sahāyarūp thatāṁ hoy to to e ṭhīk che em samaje te ja bhagavānano pūro bhakta kahevāy ane jene bījāno avaguṇ āve ne potāmāṁ guṇ paraṭhe te to game tevo moṭo hoy topaṇ tene kalyāṇanā mārgamāṁ vighna thāy che.
+
+Jem rādhikājī ghaṇā moṭāṁ hatāṁ ane bhagavānane viṣe prem paṇ atiśay hato paṇ jyāre potāmāṁ guṇ mānyo ne Śrīkṛṣṇa bhagavānane viṣe avaguṇ mānyo tyāre potānā premamāṁ tamoguṇano bhāg āvyo. pachī Śrīkṛṣṇa bhagavān tathā śrīdāmā sāthe vaḍhaveḍ karī. pachī śrīdāmāno śāp thayo teṇe karīne golokamānthī paḍīne gurjarane gher avatār līdho ane bhagavān vinā anya puruṣ hato tene dhaṇī karyo, evā mahā moṭā lāñchanane pāmyāṁ.
+
+Ane śrīdāmā hato teṇe paṇ potāmāṁ guṇ mānyo ane rādhikāmāṁ avaguṇ paraṭhyo, to rādhikāno śāp pāmīne daitya thavuṁ paḍyuṁ ane e dhāmamānthī to paḍavānī rīt nathī ne je paḍyā te to bhagavānanī icchā evī hatī, topaṇ bhagavāne em jaṇāvyuṁ je, "rādhikājī jevo moṭo hoy ne te potāmāṁ guṇ mānīne bhagavānanā bhaktano avaguṇ le, to te paṇ paḍī jāy to bījānī śī gaṇatī ?' māṭe bhagavānano bhakta hoy tene to sarve satsaṅgīno guṇ ja levo ne potāno to avaguṇ ja levo, evī rīte samajato hoy ne thoḍī buddhi hoy topaṇ teno satsaṅg divase divase vṛddhi pāmato jāy ane te vinā to jhājhī buddhi hoy to paṇ divas divas pratye satsaṅgamānthī pācho haṭhato jāy ane ante jātāṁ niścay vimukh thāy. ane vaḷī e rīt to sarva ṭhekāṇe che je, je cākar hoy athavā śiṣya hoy tene rājā hoy athavā guru hoy te jem vaḍhīne kahevā māṇḍe, temāṁ je savaḷuṁ leto jāy to te upar rājā tathā gurune atiśay het thāy che ane jene śikhāmaṇanī vāt kahe ne avaḷuṁ le to te upar het thatuṁ nathī, tem ja bhagavānanī paṇ rīt che je, jene śikhāmaṇanī vāt kahe ne savaḷuṁ le, to te upar het thāy che paṇ je avaḷuṁ le, te upar het thatuṁ nathī.”
+
+> *|| Iti vacanāmṛtam || 26|| 159||*

@@ -1,0 +1,14 @@
+---
+title: "Gaḍhaḍā Antya 38 | Sāṅkhyādikanuṁ - Sadāy sukhiyānuṁ"
+linkTitle: "38. Sāṅkhyādikanuṁ - Sadāy sukhiyānuṁ"
+description: "Saṁvat 1885nā vaiśākh sudi 14 caudaśane divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ne sarva ś"
+weight: 38
+---
+
+Saṁvat 1885nā vaiśākh sudi 14 caudaśane divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ne sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne potānā mukhāravindanī āgaḷ paramahaṁs tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī Mahārāj bolyā je, “ame sāṅkhyādik śāstranā vicāre karīne em niścay karyo che je, "māyānā kāryamānthī utpanna thayā je ākār-Mātra te sarve mithyā che. kem je, e sarve ākār kāḷe karīne nāś pāme che ane bhagavānanā akṣaradhāmane viśe je bhagavānano ākār che tathā te bhagavānanā pārṣad je mukta temanā je ākār che, te sarve satya che ne divya che ne atiśay prakāśe yukta che ane te bhagavānano ne te muktano je ākār te puruṣanā jevo dvibhuj che ne saccidānandarūp che ane te akṣaradhāmane viśe rahyā je e bhagavān te je te, te muktapuruṣ temaṇe divya evā je nānā prakāranā upacār teṇe karīne sevyā thakā ne te muktapuruṣane param ānandane upajāvatā thakā sadā virājamān che. ane evā sarvoparī je Puruṣottam bhagavān te ja dayāe karīne jīvonā kalyāṇane arthe ā pṛthvīne viśe prakaṭ thayā thakā sarva jananā nayanagocar varte che ne tamārā iṣṭadev che ne tamārī sevāne aṅgīkār kare che. ane evā je e pratyakṣa Puruṣottam bhagavān tenā svarūpamāṁ ne akṣaradhāmane viśe rahyā je bhagavān tenā svarūpamāṁ kāṁi paṇ bhed nathī; e be ek ja che ane evā je ā pratyakṣa Puruṣottam bhagavān te akṣarādik sarvanā niyantā che, iśvaranā paṇ iśvar che ne sarva kāraṇanā paṇ kāraṇ che ne sarvoparī varte che ne sarva avatāranā avatārī che ne tamāre sarvene ekāntik bhāve karīne upāsanā karavā yogya che. ane ā bhagavānanā je pūrve ghaṇāk avatār thayā che, te paṇ namaskār karavā yogya che ne pūjavā yogya che.”
+
+Ane vaḷī Śrījī mahārāje em vārtā karī je, “ek dravyādikano lobh tathā strīne viśe beṭhā-Ūṭhyānī vāsanā tathā rasane viśe jihvānī āsakti tathā dehābhimān tathā kusaṅgīmāṁ het rahī jāy tathā sambandhīmāṁ het hoy e cho vānāṁ jene hoy tene koi divas jīvate ne marīne paṇ sukh to kyārey thāy ja nahi; māṭe jene sukh icchavuṁ hoy tene evā svabhāv hoy to ṭāḷavā. ne nivṛttipar thavuṁ ne barobariyānī sobat na rākhavī, ne dehābhimāne rahit ne vairāgye yukta ne bhagavānanuṁ alpa vacan hoy temāṁ pher paḍe to te mahat vacanamāṁ pher paḍyo hoy tem mānatā hoy, evā je bhagavadbhakta moṭā sādhu te saṅghāthe potānā jīvane jaḍī devo ne tenāṁ vacanamāṁ man-Karma-Vacane vartavuṁ ne viṣayanā sambandhathī to cheṭe ja rahevuṁ paṇ eno sambandh potānā niyamano tyāg karīne thavā devo nahi ne jo viṣayano sambandh karavā māṇḍe to eno ṭhā rahe ja nahi, e siddhānt vārtā che.”
+
+> *|| Iti vacanāmṛtam ||38||261||*

@@ -1,0 +1,18 @@
+---
+title: "Varatāl 3 | Cār prakāranā moṭā puruṣanuṁ"
+linkTitle: "3. Cār prakāranā moṭā puruṣanuṁ"
+description: "Saṁvat 1882nā kārtik vadi 11 ekādaśīne divas Svāmī śrīsahajānandajī Mahārāj Śrī Varatāl madhye śrīlakṣmīnārāyaṇanā mandiramāṁ siṁhāsan upar virājamān hatā ane sarva śvet vastra dhā"
+weight: 3
+---
+
+Saṁvat 1882nā kārtik vadi 11 ekādaśīne divas Svāmī śrīsahajānandajī Mahārāj Śrī Varatāl madhye śrīlakṣmīnārāyaṇanā mandiramāṁ siṁhāsan upar virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ane kaṇṭhane viṣe gulābanāṁ puṣpanā hār dhāraṇ karyā hatā ane mastane viṣe pāghamāṁ torā virājamān hatā ane potānā mukhāravindanī āgaḷ munimaṇḍaḷ samasta tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī Mahārāj bolyā je, “āpaṇā uddhav sampradāyane viṣe jñān, vairāgya, Dharma ane bhagavānanī Bhakti e cār vānāṁ jemāṁ hoy te ekāntik bhakta kahevāy ane āpaṇā satsaṅgamāṁ moṭo karavā yogya paṇ te ja che. ane e cār sampūrṇa na hoy ne ek ja mukhyapaṇe karīne hoy topaṇ traṇ je bākī rahyāṁ te, te ekanā peṭamāṁ āvī jāy evuṁ ek kayuṁ e cāremāṁ śreṣṭha che?” tyāre Gopāḷānand svāmīe tathā Muktānand svāmīe kahyuṁ je, “he Mahārāj ! evo to ek Dharma che, te Dharma hoy to traṇe vānāṁ te puruṣamāṁ āve.”
+
+Tyāre Śrījī Mahārāj bolyā je, “Dharma to keṭalāk vimukh māṇas hoy temāṁ paṇ hoy, māṭe tene śuṁ satsaṅgamāṁ moṭo karaśuṁ?” pachī e vāt sāmbhaḷīne koithī uttar devāyo nahi, pachī Śrījī Mahārāj bolyā je, “jo māhātmye sahit bhagavānanī Bhakti hoy ne ātmaniṣṭhā, Dharma ne vairāgya e sāmānyapaṇe hoy to paṇ koi divas e dharmamānthī paḍe nahi. kemaje, je bhagavānanuṁ māhātmya jāṇato hoy te to em vicāre je, "bhagavānanī ājñāne viṣe brahmādik samagra dev rahyā che te bhagavānanī ājñā mārāthī kem lopāy ? em jāṇīne bhagavānanā niyamamāṁ nirantar rahe.”
+
+Tyāre śukamunie pūchyuṁ che, “jyāre ek māhātmye sahit bhaktie karīne sampūrṇa thāy tyāre ek Bhakti ja kem na kahī ne cār vānāṁ śā sāru kahyāṁ ? pachī Śrījī Mahārāj bolyā je, “atiśay māhātmya sahit Bhakti bhagavānane viṣe hoy to ek bhaktine viṣe traṇe āvī jāy ane sāmānya Bhakti hoy to ekamāṁ traṇ na āve, māṭe "cār vānāṁe sahit je Bhakti te jemāṁ hoy te ekāntik bhakta kahevāy' em kahyuṁ che, ane evī asādhāraṇ Bhakti to pṛthurājāne hatī, te bhagavāne var devānuṁ kahyuṁ tyāre bhagavānanī kathā sāmbhaḷyā sāru daś hajār kān māgyā paṇ bījuṁ kāṁi na māgyuṁ. ane je gopīone rāsakrīḍāmāṁ na javā dīdhī te deh mūkīne Śrīkṛṣṇa pāse gai. evī asādhāraṇ Bhakti hoy to jñānādik traṇe ek bhaktimāṁ āvī jāy.
+
+Tyāre Brahmānand svāmīe pūchyuṁ je, “evī asādhāraṇ Bhakti śe upāye karīne āve ?” tyāre Śrījī Mahārāj bolyā je, “moṭā puruṣanī sevā thakī āve che, te moṭā puruṣ paṇ cār prakāranā che. ek to dīvā jevā ne bījā maśāl jevā ne trījā vījaḷī jevā ne cothā vaḍavānaḷ atti jevāḥ temāṁ dīvā jevā hoy te to viṣayarūpī vāyue karīne olāi jāy, ane maśāl jevā hoy te paṇ tethī adhik viṣayarūpī vāyu lāge to teṇe karīne olāi jāy ne vījaḷī jevā je hoy te to māyārūpī varasādane pāṇīe karīne paṇ na olāy ane vaḍavānaḷ atti jevā hoy, te to jem vaḍavānaḷ samudramāṁ rahe che paṇ samudranā jaḷano olāvyo olāto nathī ane samudranā jaḷane pīyane mūḷadvāre kāḍhī nākhe che te pāṇī mīṭhuṁ thāy che tene megh lāvīne saṁsāramāṁ vṛṣṭi kare che, teṇe karīne nānā prakāranā ras thāy che. tem evā je moṭā puruṣ che te samudranā jaḷ jevā khārā jīv hoy tene paṇ mīṭhā karī nākhe che. evī rīte e cār prakāranā je moṭā puruṣ kahyā temāṁ je vījaḷīnā atti jevā tathā samudranā atti jevā moṭā puruṣ che, temanī sevā jo potapotānā dharmamāṁ rahīne man karma vacane kare to te jīvanā hṛdayamāṁ māhātmya sahit Bhakti āve che. te vījaḷīnā atti jevā to sādhanadaśāvāḷā bhagavānanā ekāntik sādhu che ane vaḍavānaḷ atti jevā to siddhadaśāvāḷā bhagavānanā param ekāntik sādhu che em jāṇavuṁ.”
+
+> *|| Iti vacanāmṛtam ||3|| 203||*

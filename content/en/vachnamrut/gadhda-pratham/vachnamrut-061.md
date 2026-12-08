@@ -1,0 +1,20 @@
+---
+title: "Gaḍhaḍā Pratham 61 | Baḷirājānuṁ"
+linkTitle: "61. Baḷirājānuṁ"
+description: "Saṁvat 1876nā phāgaṇ vadi 3 trījane divas Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudevanārāyaṇanā mandiranī āgaḷ līmbaḍānā vṛkṣane heṭhe oṭāne viṣe ḍholiyā"
+weight: 61
+---
+
+Saṁvat 1876nā phāgaṇ vadi 3 trījane divas Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudevanārāyaṇanā mandiranī āgaḷ līmbaḍānā vṛkṣane heṭhe oṭāne viṣe ḍholiyā upar virājamān hatā ne hīrakoranuṁ śvet dhotiyuṁ mastake bāndhyuṁ hatuṁ ne śvet pacheḍī oḍhī hatī ne śvet khes paheryo hato ne kaṇṭhamāṁ śvet puṣpanā hār dhāraṇ karyā hatā ne śvet puṣpanā torā pāghamāṁ ḍābī kore laṭakatā hatā ane potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhakatanī sabhā bharāine beṭhī hatī.
+
+Pachī Muktānand svāmīe praśna pūchyo je, “kām, krodh, lobh tathā bhay emane yoge karīne paṇ dhīraj ḍage nahi teno śo upāy che?” pachī Śrījī Mahārāj bolyā je, “huṁ deh nahi, huṁ to dehathī nokho ne sarveno jāṇanāro evo je ātmā te chuṁ” evī je ātmaniṣṭhā te jyāre atiśay dṛḍh thāy tyāre koi rīte karīne dhīraj ḍage nahi ane ātmaniṣṭhā vinā bījā anek upāy kare to paṇ dhīraj rahe nahi.”
+
+Pachī Brahmānand svāmīe pūchyuṁ je, “je ātmaniṣṭhā hoy te ant same keṭalī sahāy kare che?” pachī Śrījī Mahārāj bolyā je, "jem nadī taravī hoy tyāṁ to jene taratāṁ āvaḍatuṁ hoy te tarī jāy ne jene taratāṁ na āvaḍatuṁ hoy te to ūbho thai rahe paṇ jyāre samudra taravo hoy tyāre to te beyane vahāṇanuṁ kām paḍe che. tem ṭāḍh, taḍako, bhūkh, taras, mān, apamān, sukh, duḥkh te rūpī je nadī tene to ātmaniṣṭhāvāḷo hoy te tarī jāy paṇ mṛtyusamay to samudra jevo che; māṭe tyāṁ to ātmaniṣṭhāvāḷo hoy tathā vagar ātmaniṣṭhāvāḷo hoy e beyane bhagavānanī upāsanārūpī vahāṇanuṁ kām paḍe che. māṭe antakāḷe to bhagavānano dṛḍh āśaro hoy te ja kāmamāṁ āve che, paṇ antasame ātmaniṣṭhā kāṁi kāmamāṁ āvatī nathī. te sāru bhagavānanī upāsanāne dṛḍh karīne rākhavī.”
+
+Pachī vaḷī Muktānand svāmīe pūchyuṁ je, “bhagavānano bhakta hoy tene siddhio āḍī āve che, te jene bhagavānanā niścayamāṁ ḍagamagāṭ hoy tene ja āve che ke niścayavāḷāne āve che?” pachī Śrījī Mahārāj bolyā je, “siddhio to jene paripakva bhagavānano niścay hoy tene ja āve che ane bījāne to siddhio ghaṇī durlabh che ane e siddhione paṇ e bhaktanī parīkṣā levā sāru bhagavān ja prere che je, "ene mārī upar ghaṇaṁ het che ke siddhio upar ghaṇaṁ het che?' evī rīte bhagavān potānā bhaktanī parīkṣā jue che. pachī jo e pāko bhakta hoy ne bhagavān vinā bījuṁ kāṁi na icche ne nirvāsanik evo ekāntik bhakta hoy, to bhagavān pote te bhaktane vaś thai jāy che. jem vāmanajīe baḷirājānuṁ trilokīnuṁ rājya lai līdhuṁ ane caud lokanā be pagalāṁ karyāṁ ane trījā pagalā sāru te baḷirājāe potānuṁ śarīr āpyuṁ. evī rīte śraddhā sahit bhagavānane sarvasva āpyuṁ. toy bhagavāne ene vagar vākeṁ bādhṁyo; tāpeṇ Bhakti thakī paḍyo nahi, tyāre evī potānī ananya Bhakti joine pote bhagavān te baḷinā bandhanamāṁ āvatā havā.
+
+Ane bhagavāne to baḷirājāne kṣaṇamātra bāndhyo hato ane bhagavān to enī bhaktirūpī dorīe karīne bandhāyā che, te āj divas sudhī paṇ akhaṇḍ bhagavān baḷine daravāje ūbhā che ane baḷirājānī dṛṣṭi thakī paḷamātra paṇ bhagavān cheṭe thatā nathī. evī rīte āpaṇe paṇ bījī sarva vāsanā ṭāḷīne ane bhagavānane sarvasva arpaṇ karīne bhagavānanā dās thai raheśuṁ ane em karatāṁy bhagavān āpaṇane vadhu duḥkh deśe to bhagavān paṇ pote āpaṇe vaśya thai jaśe. śā māṭe? je pote bhaktavatsal che ane kṛpāsindhu che, te jenī potāne viṣe ati dṛḍh Bhakti dekhe tene pote ādhīn thai jāy che. pachī te premabhaktie yukta je bhaktanuṁ man te manarūpī dorīe karīne bandhanamāṁ āve che, pachī chūṭavāne samartha thatā nathī.
+
+Māṭe jem jem bhagavān āpaṇane kasaṇīmāṁ rākhe tem tem vadhu rājī thavuṁ joie je, "bhagavān jem jem mane vadhu duḥkh deśe tem tem vadhu māre vaśya thaśe ane paḷamātra mārāthī cheṭe nahi rahe,' evuṁ samajīne jem jem bhagavān ati kasaṇī detā jāy tem tem ati rājī thavuṁ paṇ koi rīte duḥkh dekhīne athavā dehanā sukh sāru pācho pag bharavo nahi.'
+
+> *|| Iti vacanāmṛtam 61*

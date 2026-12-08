@@ -1,0 +1,18 @@
+---
+title: "Sāraṅgapur 1 | Man jītyānuṁ, kūtarānā galūḍiyānuṁ"
+linkTitle: "1. Man jītyānuṁ, kūtarānā galūḍiyānuṁ"
+description: "Saṁvat 1877nā śrāvaṇ vadi 5 pañcamīne divas Svāmī śrīsahajānandajī Mahārāj gām Śrī sāraṅgapur madhye jīvākhācaranā darabāramāṁ uttarāde dvār oraḍānī osarīe virājamān hatā ne sarva"
+weight: 1
+---
+
+Saṁvat 1877nā śrāvaṇ vadi 5 pañcamīne divas Svāmī śrīsahajānandajī Mahārāj gām Śrī sāraṅgapur madhye jīvākhācaranā darabāramāṁ uttarāde dvār oraḍānī osarīe virājamān hatā ne sarva śvet vastra dhāraṇ karyāṁ hatāṁ ane potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Muktānand svāmīe praśna pūchyo je, "jitaṁ jagat ken mano hi yen' e ślokamāṁ em kahyuṁ che je "jeṇe potānuṁ man jītyuṁ teṇe sarva jagat jītyuṁ' te man jītyuṁ kem jaṇāy ?” pachī Śrījī Mahārāj bolyā je, “śabda, sparśa, rūp, ras ane gandh e je pañcaviṣay temānthī jyāre indriyo pāchā haṭhe ane koi viṣay pāmavānī icchā rahe nahi, tyāre sarve indriyo vaś thāy che ane jyāre indriyo viṣayano sparśa ja na kare tyāre man paṇ indriyo lagaṇ āve nahi ane haiyāmāṁ ne haiyāmāṁ rahe. evī rīte jene pañcaviṣayano tyāg ati dṛḍhapaṇe karīne thayo, tyāre tenuṁ man jītyuṁ jāṇavuṁ ane jo viṣay upar kāṁi prīti hoy to man jītyuṁ hoy topaṇ jītyuṁ na jāṇavuṁ.”
+
+Pachī vaḷī Muktānand svāmīe pūchyuṁ je "viṣayanī nivṛtti thayānuṁ kāraṇ te vairāgya che ke parameśvarane viṣe prīti che?' pachī Śrījī Mahārāj bolyā je, "ek to viṣayanī nivṛttinuṁ kāraṇ ātmaniṣṭhā che ane bījuṁ māhātmye sahit je bhagavānanuṁ jñān te che. temāṁ ātmaniṣṭhā to evī rītanī joie je, "huṁ caitanya chuṁ ne deh jaḍ che ane huṁ śuddha chuṁ ne deh narakarūp che ane huṁ avināśī chuṁ ne deh nāśavant che ane huṁ ānandarūp chuṁ ne deh duḥkharūp che.' evī rīte jyāre deh thakī potānā ātmāne sarva prakāre atiśay vilakṣaṇ samaje tyāre dehane potānuṁ rūp mānīne viṣayamāṁ prīti kare ja nahi. evī rīte ātmajñāne karīne viṣayanī nivṛtti thāy che.
+
+Ane bhagavānano mahimā em vicāre je, "huṁ ātmā chuṁ ane je pratyakṣa bhagavān maḷyā che te paramātmā che ane Golok, vaikuṇṭh, śvetadvip tathā brahmapur tathā anantakoṭi brahmāṇḍanā pati je brahmādik dev e sarvenā Svāmī je śrīpuruṣottam bhagavān te mane pratyakṣa maḷyā che ane te mārā ātmāne viṣe paṇ akhaṇḍ virājamān che ane te bhagavānanuṁ je ek nimeṣamātranuṁ darśan te upar anantakoṭi brahmāṇḍanāṁ je viṣayasukh che te sarvene vārī pherīne nākhī deie ane bhagavānanā ek romamāṁ jeṭaluṁ sukh rahyuṁ che teṭaluṁ sukh jo anantakoṭi brahmāṇḍanāṁ viṣayasukh bheḷāṁ karīe topaṇ tenā koṭimā bhāganī barobar paṇ thāy nahi. ane je bhagavānanuṁ Akṣaradhām che, tenī āgaḷ bījā je devatānā lok che, tene mokṣadharmane viṣe narak tulya kahyāṁ che. evā je bhagavān te mane prakaṭ maḷyā che. tene mūkīne narakanā kuṇḍ jevāṁ je viṣayanāṁ sukh tene huṁ śuṁ icchuṁ ? ane viṣayasukh to kevaḷ duḥkharūp ja che.' evī rīte bhagavānanuṁ māhātmya jāṇave karīne viṣayanī nivṛtti thāy che.
+
+Ane evī rīte je ātmajñān ane paramātmānuṁ jñān temānthī je vairāgya prakaṭe te vairāgye karīne sarva viṣayasukhanī vāsanānī nivṛtti thai jāy che ane jeṇe evī rīte samajīne viṣayasukhano tyāg karyo, tene pāchī viṣayamāṁ prīti thāy ja nahi ane enuṁ ja man jītāṇaṁ kahevāy ane evī samajaṇ vinā jhājhuṁ het jaṇātuṁ hoy paṇ jyāre koik sārā viṣayanī prāpti thāy tyāre bhagavānane paḍyā mūkīne viṣayamāṁ prīti kare athavā putrakalatrādikane viṣe prīti kare athavā rogādik sambandhī pīḍā thāy athavā pañcaviṣayanuṁ sukh hoy te maṭī jāy, tyāre bhagavānane viṣe prīti rahe nahi ane vikaḷ jevo thai jāy ane jem kūtarānuṁ galūḍiyuṁ hoy te paṇ nānuṁ hoy tyāre sāruṁ dīse tem evānī Bhakti pratham sārī dīse paṇ ante śobhe nahi.”
+
+> *Iti vacanāmṛtam 1*

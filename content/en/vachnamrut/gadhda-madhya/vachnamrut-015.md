@@ -1,0 +1,14 @@
+---
+title: "Gaḍhaḍā Madhya 15 | Svabhāvane viṣe śatrupaṇaṁ rākhyānuṁ"
+linkTitle: "15. Svabhāvane viṣe śatrupaṇaṁ rākhyānuṁ"
+description: "Saṁvat 1878nā bhādaravā sudi 2 bījane divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandiranī osarīe cākaḷo naṅkhāvīne vir"
+weight: 15
+---
+
+Saṁvat 1878nā bhādaravā sudi 2 bījane divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandiranī osarīe cākaḷo naṅkhāvīne virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ane potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī mahārāje sarve paramahaṁsane praśna pūchyo je, “game tevo kaṭhaṇ svabhāv hoy ne jo ek vicār karīe to te svabhāvano nāś thai jāy ane e vicārane mūkīne bījā hajāro vicār kare toy paṇ te bhūṇḍā svabhāv hoy te ṭaḷe nahi evo te kyo vicār che ? te jene jem samajātuṁ hoy te tem kaho.” pachī paramahaṁsamāṁ jem jene samajātuṁ hatuṁ tem teṇe kahyuṁ paṇ yathārtha koithī kahevāyuṁ nahi. pachī Śrījī Mahārāj bolyā je, “lyo ame kahīe je, "jem bāher koik potāno śatru hoy te āpaṇaṁ kāṁik kām thatuṁ hoy tene bagāḍī de athavā potānī mā-Ben sāmī gāḷo de, teno jem atiśay abhāv āve che ane je upāye karīne tenuṁ bhūṇḍuṁ thāy te upāy karāy che athavā koik bījo te śatrunuṁ bhūṇḍuṁ kare topaṇ atiśay rājī thavāy che tem je mokṣane arthe yatna karatā hoy ne temāṁ jo kāmakrodhādik māṁhelā śatru vighna kare to tenī upar paṇ tevī ja vairabuddhi thāy ane teno khaṭako kyārey paṇ ṭaḷe nahi evo vicār jene hāth āve, te e vicāre karīne śatrumātrane ṭāḷe ane jyāre koik sant e kāmādik śatrunī nindā kare tathā te śatrune khode temāṁ jene more kahyo evo vicār hoy tene te sādhuno abhāv āve nahi, sāmo te sādhuno atiśay guṇ le ane em jāṇe je "ā sādhu mārā śatrune māyārno upāy karache māṭe mārā param hetu che.' āvī jātano vicār jenā hṛdayane viṣe prāpta thayo hoy te śatrumātrano nāś karī nākhe ane koi bhūṇḍo svabhāv tenā hṛdayane viṣe rahī śake nahi ne e vinā bījā game taṭelī jātanā vicār kare paṇ kāmādik svabhāvarūpī śatru nāśapāme nahi. māṭe e svabhāv upar je śatrupaṇaṁ rākhavuṁ e ja sarva vicāramāṁ śreṣṭha vicār che.”
+
+Pachī Śrījī mahārāje vaḷī praśna karyo je, “Dharma, vairāgya, ātmajñān ane māhātmye sahit parameśvaranī Bhakti e cār vānāmānthī koi kāḷe paḍe nahi evo je hoy tene śe lakṣaṇe karīne oḷakhavo?” pachī sarve sante jene jevuṁ samajāṇaṁ teṇe tevuṁ kahyuṁ paṇ te koithī yathārtha kahevāyuṁ nahi. pachī Śrījī Mahārāj bolyā je, “jeno bāḷakapaṇāthī ja evo svabhāv hoy je koinī chāyāmāṁ to dabāy ja nahi ane e jyāṁ beṭho hoy tyāṁ koie hāṁsī-Maśkarī thāy nahi ane tene koie haḷavuṁ veṇ paṇ kahevāy nahi, evāṁ jenāṁ lakṣaṇ hoy te koi divas Dharma, vairāgya, jñān ane bhagavānanī Bhakti temānthī paḍe ja nahi ane teno mānīnā jevo svabhāv hoy topaṇ tene kalyāṇano khap hoy māṭe te satsaṅgamānthī koi prakāre jāy nahi.”
+
+> *|| Iti vacanāmṛtam || 15 ||*

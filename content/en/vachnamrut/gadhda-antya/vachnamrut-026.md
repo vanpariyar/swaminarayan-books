@@ -1,0 +1,24 @@
+---
+title: "Gaḍhaḍā Antya 26 | Man-Indriyone dābīne varte tevā santanuṁ-Dharmamāṁ rahyānuṁ"
+linkTitle: "26. Man-Indriyone dābīne varte tevā santanuṁ-Dharmamāṁ rahyānuṁ"
+description: "Saṁvat 1885nā kārtik sudi 11 ekādaśīne divas Svāmī śrīsahajānandajī Mahārāj śrīgaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ane sarva śv"
+weight: 26
+---
+
+Saṁvat 1885nā kārtik sudi 11 ekādaśīne divas Svāmī śrīsahajānandajī Mahārāj śrīgaḍhaḍā madhye dādā khācaranā darabāramāṁ śrīgopīnāthajīnā mandirane viśe virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne potānā mukhāravindanī āgaḷ paramahaṁs tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī mahārāje em vārtā karī je, “bhagavānanī peṭhe sevā karavā
+
+1 yogya evā je sant te kevā hoy? to indriyo-Antaḥkaraṇ ādik je māyānā guṇ tenī je kriyā tene pote dābīne varte paṇ enī kriyāe karīne pote dabāy nahi, ne bhagavān sambandhī kriyāne ja kare, ne pañcavartamānamāṁ dṛḍh 23 rahetā hoy, ne potāne brahmarūp māne ne Puruṣottam bhagavānanī upāsanā 45 kare. evā je sant tene manuṣya jevā na jāṇavā ne dev jevā paṇ na jāṇavā; kem je, evī kriyā dev-Manuṣyane viśe hoy nahi ane evā sant manuṣya che topaṇ bhagavānanī peṭhe sevā karavā yogya che; māṭe jene kalyāṇano khap hoy evā je puruṣ tene evā santanī sevā karavī ane evā sādhuguṇe yukta je bāi tenī sevā bāine karavī.”
+
+Pachī śrījīmahārājane ātmānandasvāmīe praśna pūchyo je, “ā satsaṅgamāṁ je vartamānano prabandh che temāṁ jyāṁ sudhī raheto hoy tyāṁ sudhī to jevo tevo hoy tene paṇ pañcaviṣaye karīne bandhan thāy nahi; paṇ koik deśakāḷane yoge karīne satsaṅgathī bahār nīsarī javāy topaṇ jene pañcaviṣay bandhan na karī śake, te puruṣ kevo hoy ? tenāṁ lakṣaṇo kaho.”
+
+Tyāre Śrījī Mahārāj bolyā je, “jenī buddhimāṁ dharmāṁś viśeṣapaṇe vartato hoy ne āstikapaṇaṁ hoy je,"ā lokamāṁ je sāruṁ-Narasuṁ karma kare che, tenuṁ je sāruṁ-Narasuṁ phaḷ tene jarūr paralokamāṁ bhogave che,' evī dṛḍh mati jene hoy tathā lāj hoy je, "bhūṇḍuṁ karīśuṁ to ā lokamāṁ māṇas āgaḷ śuṁ mukh dekhāḍīśuṁ?' evo je hoy, te game tyāṁ jāy topaṇ ene koi padārtha tathā strīādik te bandhan karī śake nahi. jem mayārām bhaṭṭa che tathā mūḷajī brahmacārī che tathā niṣkuḷānandasvāmī che, evī jātanā je hoy tene strīdhanādik padārthano yog thāy topaṇ e ḍage nahīṁ.
+
+Ane evo hoy ne tene jo ek ātmaniṣṭhāpaṇaṁ hoy je, "huṁ to ātmā chuṁ, brahma chuṁ, te māre viśe śubh-Aśubh kriyā lāgatī nathī, huṁ to asaṅg chuṁ,' evuṁ aṅg hoy; tathā bījuṁ em hoy je, bhagavānano mahimā bahu samaje ne te mahimānī bahu vārtā kare je, "kāṁik Dharma viruddha vartāi jaśe teno śo bhār che ? bhagavānano mahimā bahu moṭo che.' e be rītanā je hoy temāṁ e be rītanā je doṣ te Dharma pāḷavāmāṁ moṭā antarāyarūp che;
+
+Māṭe āvī rīte samaje to sāruṁ je, "ātmaniṣṭhā paṇ yathārtha hoy tathā bhagavānanuṁ māhātmya paṇ sārī peṭhe samaje ane niṣkāmapaṇaṁ, nirlobhapaṇaṁ, niḥsvādapaṇaṁ, niḥsnehapaṇaṁ, nirmānapaṇaṁ e ādik je Dharma tene bhagavānanī prasannatāne arthe samajīne dṛḍhapaṇe pāḷe ane em samaje je, "huṁ e dharmane pāḷīś to mārī upar bhagavān bahu rājī thaśe ne jo mane koi rīte dharmamānthī kāṁik bhaṅg paḍaśe to bhagavānano mārī upar bahu kurājīpo thaśe.' evī rīte jenā antaramāṁ dṛḍh granthī hoy te bhakta je te dharmamānthī koi divas paḍe ja nahīṁ. ane evo je hoy tene koi māyik padārtha bandhan karī śake nahīṁ ane āvī rītanī samajaṇavāḷo na hoy ne bījo game tevo jñānavāḷo hoy ke bhaktivān hoy tene paṇ dharmamānthī kāṁik bhaṅg thai jāy kharo tathā māyik padārtha bandhan kare kharuṁ, e siddhānt vārtā che.”
+
+Pachī vaḷī Śrījī mahārāje kṛpā karīne em vārtā karī je, “amane ahaṅkār na game. te ahaṅkār bhaktipaṇāno hoy, tyāgapaṇāno hoy, vairāgyapaṇāno hoy, brahmapaṇāno hoy, samajaṇano hoy, vartamān pāḷyāno hoy, e rītano je je ahaṅkār te amane na game. ane dambh na game. te dambh te śuṁ ? to potānā hṛdayamāṁ bhagavānano niścay, Bhakti ane Dharma te thoḍāṁ hoy ne bījā āgaḷ potānī moṭyap vadhāryā sāru uparathī to tene bahu jaṇāve, te na game ane potāne ne bhagavānane je abhedapaṇe bhaje te na game tathā je niyam dhāryo hoy te niyamane ghaḍīk mūkī de ne vaḷī ghaḍīkamāṁ pāḷe, evī rīte je śithil vartato hoy te na game ane bhagavānano mahimā to jhājho moṭo samaje ne potāne atiśay tucchapaṇe samaje paṇ dehathī judo je ātmā te rūp potāne na māne, te na game. ane have je game te kahīe chīe je, bhagavānano mahimā to yathārtha samaje ne potānā dehathī vyatirikat je potāno ātmā tene brahmarūp samaje ane dharmamāṁ dṛḍh rahyo hoy ane bhagavānanī acaḷ Bhakti karato hoy ane āvī rītano pote hoy topaṇ satsaṅgamāṁ koik kāṁi na samajato hoy ne bhagavānano niścay to hoy tene moṭo jāṇe ne tenī āgaḷ potāne ati tuccha jāṇe ane vārtā karyāmāṁ potānā mukhe karīne potānī samajaṇano keph koinī āgaḷ lagār paṇ jaṇāve nahi, evo je hoy te amane bahu game.” evī rīte Śrījī Mahārāj vārtā karīne potāne utāre padhāryā.
+
+> *|| Iti vacanāmṛtam||26||249||*

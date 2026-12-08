@@ -1,0 +1,12 @@
+---
+title: "Gaḍhaḍā Madhya 24 | Sāṅkhya ane yoganiṣṭhānuṁ"
+linkTitle: "24. Sāṅkhya ane yoganiṣṭhānuṁ"
+description: "Saṁvat 1879nā śrāvaṇ sudi 8 aṣṭamīne divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramānthī ghoḍīe caḍhīne Śrī lakṣmī vāḍīe padhāryā hatā ne tyāṁ cota"
+weight: 24
+---
+
+Saṁvat 1879nā śrāvaṇ sudi 8 aṣṭamīne divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramānthī ghoḍīe caḍhīne Śrī lakṣmī vāḍīe padhāryā hatā ne tyāṁ cotarā upar uttarāde mukhāravinde virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne kaṇṭhane viṣe mogarānāṁ puṣpano hār paheryo hato ne pāghane viṣe mogarānāṁ puṣpano toro dhāraṇ karyo hato ne potānā mukhāravindanī āgaḷ paramahaṁs tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Muktānand svāmīe Śrījī mahārājane praśna pūchyo je, “he Mahārāj! bhagavānane viṣe acaḷ niṣṭhāvāḷā je bhakta hoy tene koi jātano vikṣep āḍo āve ke na āve ?” pachī Śrījī Mahārāj bolyā je, “ek to yoganiṣṭhā che ne bījī sāṅkhyaniṣṭhā che. temāṁ yoganiṣṭhāvāḷo je bhagavānano bhakta te bhagavānanā svarūpamāṁ potānī akhaṇḍ vṛtti rākhe ane sāṅkhyaniṣṭhāvāḷo je bhagavānano bhakta te to manuṣyanāṁ sukh tathā siddha, cāraṇ, vidvādhar, gandharva, devatā e sarvenāṁ je sukh tene samajī rākhe tathā caud lokanī māṁhilī kore je sukh che te sarvenuṁ parimāṇ karī rākhe je, "ā sukh te āṭaluṁ ja che' ane e sukhanī keḍye je duḥkh rahyuṁ che tenuṁ paṇ parimāṇ karī rākhe. pachī duḥkhe sahit evāṁ je e sukh te thakī vairāgyane pāmīne parameśvarane viṣe ja dṛḍh prīti rākhe, evī rīte sāṅkhyaniṣṭhāvāḷāne to samajaṇanuṁ baḷ hoy ane yoganiṣṭhāvāḷāne to bhagavānanā svarūpamāṁ akhaṇḍ vṛtti rākhavī tenuṁ ja baḷ hoy paṇ koik viṣam deśakāḷādikane yoge karīne koik vikṣep āve to bhagavānanā svarūpamāṁ vṛtti rahetī hoy te kāṁik bīje paṇ coṇṭī jāy. kem je, yoganiṣṭhāvāḷāne samajaṇanuṁ baḷ thoḍuṁ hoy māṭe kāṁik vighna thai jāy kharuṁ ane sāṅkhyaniṣṭhā ne yoganiṣṭhā e be jo ekane viṣe hoy to pachī kāṁi vāndho ja na rahe ane evo je bhagavānano bhakta hoy te to bhagavānanī mūrti vinā bījā koi padārthamāṁ lobhāy ja nahi ane em samaje je, "bhagavānanuṁ je Akṣaradhām ne te dhāmane viṣe rahī evī je bhagavānanī mūrti ne te dhāmane viṣe rahyā evā je bhagavānanā bhakta te vinā je je lok che ne te lokane viṣe rahyā evā je dev che ne te devanā je vaibhav che, te sarve nāśavant che.' em jāṇīne ek bhagavānane viṣe ja dṛḍh prīti rākhe che. māṭe evā bhaktane to koi jātano vikṣep āvato nathī.”
+
+> *||Iti vacanāmṛtam||24||157||*

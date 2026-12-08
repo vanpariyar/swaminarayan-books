@@ -1,0 +1,22 @@
+---
+title: "Gaḍhaḍā Antya 29 | Vīs vīs varasanā be haribhaktanuṁ"
+linkTitle: "29. Vīs vīs varasanā be haribhaktanuṁ"
+description: "Saṁvat 1885nā poṣ sudi 2 bījane divas Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ meḍīne āgaḷ oṭā upar ḍholiyo ḍhaḷāvīne rātrine same virājamān hatā ane sarva śvet"
+weight: 29
+---
+
+Saṁvat 1885nā poṣ sudi 2 bījane divas Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādā khācaranā darabāramāṁ meḍīne āgaḷ oṭā upar ḍholiyo ḍhaḷāvīne rātrine same virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne potānā mukhāravindanī āgaḷ sādhu tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī mahārāje śukamunine praśna pūchyo je, “be satsaṅgī che tenī avasthā vīs vīs varṣanī che tathā beyane niścay, het, Bhakti, vairāgya, Dharma te barobar che. ane temānthī ekane to prārabdhayoge karīne paraṇīne strī maḷī ne ekane na maḷī ne sāṅkhyayogī rahyo ne ene paṇ paraṇyānī to icchā hatī paṇ maḷī nahi. tyāre e be jaṇane tīvra vairāgya to prathamathī ja na hato; māṭe viṣayabhogamāṁ beyane tīkṣṇa vṛtti hatī. te tīkṣṇa vṛtti ochī te e gṛhastha thayo tenī thāy ke sāṅkhyayogīnī thāy ? te kaho. ane ved to em kahe che je, "jene tīvra vairāgya hoy tene brahmacaryapaṇā thakī ja sannyās karavo ane jene mand vairāgya hoy tene viṣayabhoganī tīkṣṇatā ṭāḷyāne arthe gṛhasthāśram karavo ne pachī vānaprastha thavuṁ ne pachī sannyās karavo.' māṭe vicārīne uttar karajyo.”
+
+Pachī śukamunie eno uttar karavā māṇḍyo paṇ thayo nahīṁ. pachī Śrījī mahārāje eno uttar karyo je, “e gṛhasthāśramī sāro ne bījo je sāṅkhyayogī te bhūṇḍo; kem je, ene tīvra vairāgya nathī; māṭe eṇe viṣayane tuccha ne asatya jāṇyā nathī. tem kāṁi potāmāṁ ātmaniṣṭhānī paṇ dṛḍhatā nathī. te sāru e satsaṅgathī bahār jāy ne viṣayano yog thāy to bandhāi jāy ne jo viṣayano yog na thāy to satsaṅganī pāchī lālac rākhe ne satsaṅgamāṁ āve ane je gṛhastha che tene cha mahine santanā darśan thāy topaṇ samās rahe. māṭe mand vairāgyavāḷāne tyāg karavo e ṭhīk nathī, tyāg to tīvra vairāgyavāḷāne karavo te ṭhīk che. ane mand vairāgyavāḷo tyāg kare to eno tyāg deh paryant nabhe nahi; varṣe, be varṣe, das varṣe tenā tyāgamāṁ vighna jarūr paḍe.”
+
+Tyāre śukamunie āśaṅkā karī je, “he Mahārāj ! e mand vairāgyavāḷo tyāgī che te sant thakī bhagavānanā māhātmyanī vāt sāmbhaḷe ne pachī pote manamāṁ vicār kare to śuṁ ene tīvra vairāgya na āve ? ane prathamathī ja tīvra vairāgya to koikane prārabdhayoge karīne haśe ane bahudhā to em pratyakṣa dekhāy che je, āne vairāgya na hato ne pachī thayo, tyāre enuṁ kem samajavuṁ?”
+
+Pachī Śrījī Mahārāj bolyā je, “eno to em uttar che je, potāne vicāre tathā koi rīte tīvra vairāgya thāy nahi. ane jo Dharma, jñān, vairāgya, Bhakti e cār guṇe karīne sampanna evā je moṭā sādhu tenī sāthe ene atiśay het thāy; jem bhagavān sāthe het thāy che tyāre to te juve, sāmbhaḷe, bole ityādik je je kriyāne kare te potāne je moṭā sant sāthe het che tenī marajī pramāṇe ja kare paṇ tenī marajī na hoy tevī koi kriyā kare nahi. ane te santanī marajīthī bāher vartyāmāṁ tenā manane viśe nirantar bhay varte je, "jo huṁ emanī marajī pramāṇe nahi vartuṁ to e mārī sāthe het nahi rākhe;' te sāru nirantar tenī marajī pramāṇe varte. māṭe jo evuṁ sant sāthe het thayuṁ hoy to vairāgya na hoy to paṇ eno tyāg pār paḍe.
+
+Ane juone, āpaṇā satsaṅgamāṁ bāi, bhāi, paramahaṁs e sarvene amārī upar het che to moṭerī be-Traṇ bāio che te barobar bījī sarve bāio vartamān pāḷe che. kem je, e manamāṁ em jāṇe che je, "jo ame khabaḍadār thaine vartamān nahi pāḷīe to mahārājanuṁ het amārī upar nahi rahe ne kurājī thaśe.' tathā paramahasaṁ māṁ paṇ ame che tathā bījā je satsagīṁ tathā brahmacārī tathā pāḷā e sarvemāṁ paṇ em che tathā deśadeśanāṁ haribhakta bāi-Bhāi cheṭe rahyāṁ che te paṇ vartamānamāṁ khabaḍadār varte che ane em jāṇe che je, "jo āpaṇ sārī peṭhe nahi vartee to Mahārāj kurājī thaśe.' māṭe amāre viśe hete karīne bandhāṇāṁ thakāṁ sarve dharmamāṁ dṛḍhapaṇe varte che; paṇ vairāgya to koikane thoḍo haśe ne koikane jhājho haśe, teno kāṁi meḷ che nahīṁ.
+
+Ane ame pañcāḷāmāṁ more māndā thayā hatā ne temānthī jo kāṁik thayuṁ hot to jem hamaṇāṁ sarvenī vṛttio che tevī na rahet. tyāre to je tīvra vairāgyavāḷā hoy te dharmamāṁ rahe tathā tenī sāthe jeṇe potānā jīvane hete karīne bāndhī rākhyo hoy te dharmamāṁ rahe tathā je satsaṅgano yog rākhe ne bhagavānane antaryāmī jāṇīne potapotānā niyam kahyā che te pramāṇe varte to dharmamāṁ rahe ane e vinā bījānuṁ to kāṁi ṭhīk rahe nahīṁ. māṭe ame je praśna pūchyo hato teno ā ame kahyo e ja uttar che.”
+
+> *||Iti vacanāmṛtam ||29||*

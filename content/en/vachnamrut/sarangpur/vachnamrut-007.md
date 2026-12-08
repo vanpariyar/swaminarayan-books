@@ -1,0 +1,12 @@
+---
+title: "Sāraṅgapur 7 | Naimiṣāraṇya kṣetranuṁ"
+linkTitle: "7. Naimiṣāraṇya kṣetranuṁ"
+description: "Saṁvat 1877nā śrāvaṇ vadi 11 ekādaśīne divas rātrine same Śrījī Mahārāj gām Śrī sāraṅgapur madhye jīvākhācaranā darabāramāṁ uttarāde dvār oraḍānī osarīe ḍholiyā upar virājamān hatā"
+weight: 7
+---
+
+Saṁvat 1877nā śrāvaṇ vadi 11 ekādaśīne divas rātrine same Śrījī Mahārāj gām Śrī sāraṅgapur madhye jīvākhācaranā darabāramāṁ uttarāde dvār oraḍānī osarīe ḍholiyā upar virājamān hatā ane sarva śvet vastra dhāraṇ karyāṁ hatāṁ ne potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Ane Śrījī mahārāje śrīmad bhāgavat purāṇanā pratham skandhanī kathā vañcāvavāno ārambh karāvyo hato. tyāre temāṁ em vārtā āvī je "jyāṁ manomay cakranī dhārā kuṇṭhit thāy tyāṁ naimiṣāraṇya kṣetra jāṇavuṁ, e vārtāne sāmbhaḷīne Muktānand svāmīe pūchyuṁ je, "he Mahārāj ! e manomay cakra te śuṁ che? ne enī dhārā te śī samajavī?' pachī Śrījīmahārāj bolyā je, "manomay cakra te manane jāṇavuṁ ane enī dhārā te daś indriyo che em jāṇavuṁ ane te indriyorūp je mananī dhārā te je ṭhekāṇe ghasāine būṭhī thai jāy tene naimiṣāraṇya kṣetra jāṇavuṁ. te ṭhekāṇe jap, tap, vrat, dhyān, pūjā e ādik je sukṛt teno je ārambh kare te dinadin pratye vṛddhi pāme. evuṁ je naimiṣāraṇya kṣetra te je ṭhekāṇe bhagavānanā ekāntik sādhu rahetā hoy te ṭhekāṇe jāṇavuṁ. ane jyāre manomay cakranī indriyorūp je dhārā te būṭhī thai jāy tyāre śabda, sparśa, rūp, ras ane gandh e pañcaviṣayane viṣe kyāṁy prīti rahe nahi. ane jyāre koi rūpavān strī dekhāy athavā vastra alaṅkārādik ati sundar padārtha dekhāy, tyāre mūḷago tenā manamāṁ atiśay abhāv āve paṇ temāṁ indriyonī vṛtti jaine coṇṭe nahi. jem ati tīkhī aṇīvāḷuṁ bāṇ hoy te je padārthamāṁ coṇṭāḍe te padārthane vīndhīne māṁhī praveś karī jāy che ane pāchuṁ kāḍhyuṁ paṇ nīsare nahi ane tenā te bāṇamānthī phaḷ kāḍhī līdhuṁ hoy ne pachī thothuṁ rahyuṁ hoy teno bhītamāṁ ghā kare to tyānthī uthaḍakīne pāchuṁ paḍe che, paṇ jem phaḷ sotuṁ bhīntane viṣe coṇṭī jāy che tem coṇṭe nahi, tem jyāre manomay cakranī dhārā je indriyo te buṇṭhiyo thai jāy tyāre game tevā śreṣṭha viṣay hoy temāṁ paṇ indriyonī vṛtti coṇṭe nahi ane thothānī peṭhe indriyonī vṛttio pāchī haṭhe, evuṁ vartāy tyāre jāṇīe je manomay cakranī dhārā kuṇṭhit thai gai. evuṁ santanā samāgamarūpī naimiṣāraṇya kṣetra jyāṁ dekhāy tyāṁ kalyāṇane icchavuṁ ane tyāṁ ati dṛḍh man karīne rahevuṁ.”
+
+> *|| Iti vacanāmṛtam || 7 || 85 ||*

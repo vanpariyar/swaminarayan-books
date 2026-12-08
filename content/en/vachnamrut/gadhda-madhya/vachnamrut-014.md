@@ -1,0 +1,14 @@
+---
+title: "Gaḍhaḍā Madhya 14 | Nirvikalpa samādhinuṁ"
+linkTitle: "14. Nirvikalpa samādhinuṁ"
+description: "Saṁvat 1878nā bhādaravī sudi 1 pratipadāne divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandir pāse uttarāde bāraṇe oraḍā"
+weight: 14
+---
+
+Saṁvat 1878nā bhādaravī sudi 1 pratipadāne divas Svāmī śrīsahajānandajī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandir pāse uttarāde bāraṇe oraḍānī osarī upar virājamān hatā ne śvet khes paheryo hato ne śvet cādar oḍhī hatī ne mastak upar śvet pheṇṭo bāndhyo hato ne pheṇṭā upar rātā karṇikāranā puṣpanuṁ choguṁ virājamān hatuṁ ne sundar kuṅkumano cāndalo bhālane viṣe virājamān hato ne potānā mukhāravindanī āgaḷ munimaṇḍaḷ tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Muktānand svāmīe pūchyuṁ je, “bhagavānanā svarūpane viṣe je sant tadātmakapaṇāne pāme che te samādhie karīne pāme che ke eno koi bījo paṇ upāy che ?” pachī Śrījī Mahārāj bolyā je, “jeṇe bhagavānanuṁ svarūp jevuṁ kāle ame kahyuṁ tevuṁ yathārtha jāṇyuṁ hoy ne temāṁ koi jātanuṁ utthān rahyuṁ na hoy, jem ā līmbaḍānuṁ vṛkṣa che te ekavār jāṇī līdhuṁ che pachī koi rīte manamāṁ saṅkalpa thato nathī je "līmbaḍo haśe ke nahi hoy ?' evī rīte game teno saṅg thāy ane game tevāṁ śāstra sāmbhaḷe paṇ koi rīte karīne bhagavānanā svarūpano je niścay karyo hoy temānthī man ḍagamage nahi, evo je nirutthānapaṇe bhagavānano niścay ene ame tadātmakapaṇaṁ kahīe chīe. ane evuṁ je e tadātmakapaṇaṁ te bhagavānanā ekāntik bhaktanā prasaṅge karīne thāy che paṇ kevaḷ samādhie karīne nathī thatuṁ ane evuṁ je e tadātmakapaṇaṁ tene ja nirvikalpa samādhi kahīe chīe ne evī jātanī jene nirvikalpa samādhi thai hoy te santanuṁ svarūp paṇ nirguṇ brahma ja che.
+
+Ane evā aḍag niścayavāḷā je sant te nivṛttimārgane viṣe varte athavā pravṛtti mārgane viṣe varte topaṇ enuṁ nirguṇ ja svarūp che jem nārad ne sanakādik e sarve nivṛttimārgane viṣe pravartyā ane saptaṛṣi tathā janakādik rājā e sarve pravṛttimārgane viṣe pravartyā paṇ e sarvene bhagavānanā niścaye karīne nirguṇ jāṇavā ane je nivṛtti mārgane viṣe pravartyā hoy ne jo bhagavānano niścay na hoy to tene māyik guṇe karīne saguṇ jāṇavā. ane em jāṇavuṁ je, "ā atiśay tyāgī jaṇāy che paṇ ene bhagavānano niścay nathī māṭe e ajñānī che te jarūr narakamāṁ jaśe.' ane jene bhagavānanā svarūpano evo niścay che ne jo temāṁ kāṁik thoḍī ghaṇī khoṭ rahī gai haśe topaṇ te bhūṇḍī gatine nahi pāme, te to ante jāto nirguṇapaṇāne ja pāmaśe ane jene bhagavānanā svarūpano to evo niścay nathī ne te sudho tyāgī raheto hoy ne kām, krodh, lobhādine ṭāḷyāmāṁ sāvadhān vartato hoy topaṇ enā ṭāḷyā kāmādik nahi ṭaḷe ane te ante kharāb thaine narakamāṁ ja jaśe ane āvuṁ je bhagavānanā svarūpanuṁ jñān te jene thayuṁ hoy ne tene thoḍī buddhi hoy topaṇ ene moṭī buddhivāḷo jāṇavo ane āvuṁ bhagavānanā svarūpanuṁ jñān jene na hoy ne tene jo jhājhī buddhi hoy topaṇ tene buddhihīn jāṇavo.”
+
+> *|| Iti vacanāmṛtam || 14 || 147 ||*

@@ -1,0 +1,14 @@
+---
+title: "Gaḍhaḍā Pratham 13 | Vaḍ-Pīparanī ḍāḷ bīje ropyānuṁ"
+linkTitle: "13. Vaḍ-Pīparanī ḍāḷ bīje ropyānuṁ"
+description: "Saṁvat 1876nā māgaśar vadi 1 paḍavāne divas rātrine same Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandirane samīpe līmbaḍānā vṛkṣanī heṭhe o"
+weight: 13
+---
+
+Saṁvat 1876nā māgaśar vadi 1 paḍavāne divas rātrine same Śrījī Mahārāj Śrī Gaḍhaḍā madhye dādākhācaranā darabāramāṁ śrīvāsudev nārāyaṇanā mandirane samīpe līmbaḍānā vṛkṣanī heṭhe oṭā upar ḍholiyo ḍhaḷāvīne virājamān hatā ane rāto suravāḷ paheryo hato ane rātī ḍagalī paherī hatī ane māthe sonerī śeluṁ bāndhyuṁ hatuṁ ane kaṭīne viṣe sonerī śeluṁ bāndhyuṁ hatuṁ ane kaṇṭhane viṣe motīnī māḷāo paherī hatī ane pāghane viṣe motīnā torā laṭakatā mūkyā hatā ane potānā mukhāravindanī āgaḷ muni tathā deśadeśanā haribhaktanī sabhā bharāine beṭhī hatī.
+
+Pachī Śrījī mahārājane nityānand svāmīe praśna pūchyo je, “deh deh pratye jīv ek che ke anek che ? ane jo ek kaheśo to vaḍ, pīpar ādik je vṛkṣa che tenī ḍāḷakhīo kāpīne bīje ṭhekāṇe rope che tyāre tevuṁ ne tevuṁ ja vṛkṣa thāy che. e te ek jīv be prakāre thayo ke bīje jīve praveś karyo ? ane kaheśo je "e to eno e jīv che' to jīv to akhaṇḍ che ane acyut che te kapāṇo kem?”
+
+Tyāre Śrījīmahārāj bolyā je, "lyo eno uttar karīe je, Śrīkṛṣṇa bhagavān che tenī puruṣ ane prakṛti e be śaktio che. te jagatanī utpatti, sthiti ane pralay tenuṁ kāraṇ che. te puruṣ-Prakṛtirūp je potānī be śaktio tenuṁ grahaṇ karīne pote virāṭarūpane dhāratā havā ane te virāṭarūp je e bhagavān te pratham brāhmakalpane viṣe to potānā aṅg thakī brahmādik stamb paryant samagra jīvane sṛjatā havā ane pādmakalpane viṣe to e bhagavān brahmārūpe karīne marīcyādikane sṛjatā havā ane kaśyap ane dakṣarūpe karīne dev, daitya, manuṣya ane paśupakṣyādik samagra sthāvar-Jaṅgam je jīv tene sṛjatā havā. evā je Śrīkṛṣṇa bhagavān te puruṣ prakṛtirūp je potānī śakti teṇe sahit thakā jīv jīv pratye antaryāmīrūpe rahyā che ane je jīve jevāṁ karma karyāṁ che te jīvane tevā dehane pamāḍe che. ane te jīv che teṇe pūrvajanmane viṣe keṭalāṅk karma to sattvaguṇ pradhānapaṇe karīne karyāṁ che ane keṭalāṅk karma to rajoguṇ pradhānapaṇe karīne karyāṁ che ane keṭalāṅk karma to tamoguṇ pradhānapaṇe karīne karyāṁ che, te karmane anusāre e jīvane bhagavān je te udbhij jātinā je deh, jarāyuj jātinā je deh, svedaj jātinā je deh ane aṇḍaj jātinā je deh, tene pamāḍe che ane sukhaduḥkharūp je karmanāṁ phaḷ tene pamāḍe che ane te jīvanāṁ karmane anusāre tenā deh thakī bījā dehane sṛje che. jem "kaśyap ādik prajāpatinā deh thakī anek jātinā dehane sṛjatā havā' tem enā e bhagavān antaryāmīrūpe karīne samagra jīv jīv pratye rahyā thakā je deh thakī jem upajyānī rīti hoy tem bījā dehane upajāve che, paṇ je jīv thakī bījā dehane upajāve che te jīv ja anek rūpe thāy em nathī. e to je jīvane jenā dehathakī upajyāno karmasambandh prāpta thayo hoy te jīvane te dvārāe upajāve che.
+
+> *|| Iti vacanāmṛtam || 13||*
