@@ -2,11 +2,11 @@
 name: gujarati-scripture-pdf-to-hextra
 description: >-
   Convert Gujarati scripture PDFs (including legacy non-Unicode Bhasha Bharati /
-  GopikaTwo / AlokTwo / AjantaTwo fonts) into bilingual Hugo Hextra book
-  sections with one Adhyay/Prakaran per article in both Gujarati Unicode and
-  Romanized IAST English transliteration, plus bilingual FlexSearch indexing.
-  Use when the user provides a PDF of a Swaminarayan or Gujarati scripture to
-  add to this Hextra library.
+  GopikaTwo / AlokTwo / AjantaTwo and Shree-Lipi SHREE-GUJ7 / SHREE-DEV7 fonts)
+  into bilingual Hugo Hextra book sections with one Adhyay/Prakaran per article
+  in both Gujarati Unicode and Romanized IAST English transliteration, plus
+  book-scoped FlexSearch indexing. Use when the user provides a PDF of a
+  Swaminarayan or Gujarati scripture to add to this Hextra library.
 ---
 
 # Gujarati Scripture PDF to Hextra
@@ -34,7 +34,9 @@ Hextra repository (`content/gj/<book>/` and `content/en/<book>/`).
 2. Determine the encoding:
    - **Legacy Bhasha Bharati / GopikaTwo** (`BBharatiGopikaTwo`, `BBharatiAlokTwo`,
      `BBharatiAjantaTwo`, `BBharatiAjubaTwo`, `B_Bharati05`, `B_BharatiSymbol10`):
-     Supported directly by [scripts/bb_decoder.py](./scripts/bb_decoder.py).
+     Supported directly by [scripts/bb_decoder.py](./scripts/bb_decoder.py) and [scripts/convert_pdf.py](./scripts/convert_pdf.py).
+   - **Legacy Shree-Lipi (`SHREE-GUJ7-*` + `SHREE-DEV7-*`, e.g. CorelDRAW PDFs like Vachnamrut)**:
+     Supported by [scripts/shree_decoder.py](./scripts/shree_decoder.py) (`decode_shree_guj7`, `decode_shree_dev7`) and [scripts/convert_vachnamrut.py](./scripts/convert_vachnamrut.py). Filter out CorelDRAW 2-up spread bleed outside `0 <= left < page_width`, sort spans on each line by `left`, and drop overlapping duplicate `0769` spans (`width <= 20`).
    - **Other legacy fonts or Unicode**: Extract XML first and inspect sample lines;
      extend or replace the decoder before generating articles.
 3. Convert the PDF to coordinate-annotated XML:
@@ -67,8 +69,8 @@ If any unmapped ASCII letters, symbols, or suspect matra combinations appear:
 
 ## Step 3: Generate Gujarati & English (IAST) Articles
 
-Run [scripts/convert_pdf.py](./scripts/convert_pdf.py) to emit one Markdown file per
-Adhyay/Prakaran in both `content/gj/<book-slug>/` and `content/en/<book-slug>/`:
+Run [scripts/convert_pdf.py](./scripts/convert_pdf.py) (for Bhasha Bharati PDFs) or [scripts/convert_vachnamrut.py](./scripts/convert_vachnamrut.py) (for Shree-Lipi multi-Prakaran Vachnamrut PDFs) to emit one Markdown file per
+Adhyay/Prakaran/Vachnamrut in both `content/gj/<book-slug>/` and `content/en/<book-slug>/`:
 
 ```bash
 python3 .agents/skills/gujarati-scripture-pdf-to-hextra/scripts/convert_pdf.py \
@@ -88,20 +90,17 @@ Conventions enforced by the generator (and required by `markdownlint` + Hextra):
 - **`_index.md`** sets `cascade: { type: docs }` so Hextra provides the left chapter sidebar, right TOC, breadcrumbs, and prev/next Adhyay pager.
 - **`linkTitle`** uses short numbered labels (`૧. ...` / `1. ...`) and `weight: <n>` for numeric sidebar ordering.
 - **Verse formatting**: Each numbered couplet/stanza is a paragraph with two trailing spaces (`  \n`) between half-lines, and closing colophons use blockquotes (`> *...*`) so `markdownlint` rule `MD036` passes.
-- **IAST Transliteration** ([scripts/guj_to_iast.py](./scripts/guj_to_iast.py)): Uses standard diacritics (`ā, ī, ū, ṛ, ḷ, ṅ, ñ, ṇ, ṁ, ś, ṣ, ṭ, ḍ`), Gujarati final schwa deletion on multi-syllable non-conjunct words, nasal assimilation, `|` / `||1||` verse delimiters, and proper-noun capitalization.
+- **IAST Transliteration** ([scripts/guj_to_iast.py](./scripts/guj_to_iast.py)): Uses standard diacritics (`ā, ī, ū, ṛ, ḷ, ṅ, ñ, ṇ, ṁ, ś, ṣ, ṭ, ḍ`), Gujarati final schwa deletion on multi-syllable non-conjunct words, `dev_word_to_iast` for embedded Devanagari Sanskrit shlokas (preserving final `a`), nasal assimilation, `|` / `||1||` verse delimiters, and proper-noun capitalization.
 
 ## Step 4: Wire Navigation & Search
 
 1. Add the book to `menu.main` for both `gj` and `en` languages in [hugo.yaml](../../../../hugo.yaml).
 2. Add a `<card>` link on [content/gj/_index.md](../../../../content/gj/_index.md) and [content/en/_index.md](../../../../content/en/_index.md).
-3. Verify [assets/js/flexsearch.js](../../../../assets/js/flexsearch.js) still includes:
-   - Gujarati Unicode range `\u{0A80}-\u{0AFF}` in the FlexSearch tokenizer regex.
-   - `.normalize('NFD').replace(/[\u0300-\u036f]/g, '')` so plain ASCII queries match IAST diacritics.
-   - Loading `en.search-data.json` alongside `gj.search-data.json` on the default `gj` site.
+3. Scoped per-book search ([assets/js/flexsearch.js](../../../../assets/js/flexsearch.js) + [layouts/_partials/components/search-dialog.html](../../../../layouts/_partials/components/search-dialog.html)) automatically discovers every top-level book under `site.Home.Sections.ByWeight`, builds `<lang>.<book-slug>.search-data.json`, and exposes a book-selector pill bar inside the search modal with plain-English ASCII matching (`normalize('NFD')` + phonetic normalization) alongside Gujarati `\u{0A80}-\u{0AFF}`.
 
 ## Step 5: Build & Verify
 
-Run the full lint, build, and search verification:
+Run the full lint and production build:
 
 ```bash
 npm test
@@ -109,6 +108,6 @@ npm run build
 ```
 
 Then confirm:
-- `public/en.search-data.min.*.json` and `public/gj.search-data.min.*.json` exist and contain the new book's routes.
-- Both Gujarati and English (ASCII and IAST) queries return hits in FlexSearch.
-- Generated HTML pages in `public/<book-slug>/adhyay-001/index.html` and `public/en/<book-slug>/adhyay-001/index.html` cross-link via the language switcher.
+- `public/<lang>.<book-slug>.search-data.min.*.json` exists and contains only that book's routes.
+- The search modal renders the book selector bar and both Gujarati and English (ASCII and IAST) queries return hits in FlexSearch.
+- Generated HTML pages in `public/<book-slug>/.../index.html` and `public/en/<book-slug>/.../index.html` cross-link via the language switcher.
