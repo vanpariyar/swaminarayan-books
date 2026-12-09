@@ -2,7 +2,7 @@
   {{- $isGj := eq .Language.Lang "gj" -}}
   {{- $scopeLabel := cond $isGj "પુસ્તક:" "Book:" -}}
   {{- $allBooksLabel := cond $isGj "બધાં પુસ્તકો" "All Books" -}}
-  {{- $inPlaceholderTpl := cond $isGj "%sમાં શોધો..." "Search in %s..." -}}
+  {{- $inPlaceholderTpl := cond $isGj "%sમાં શોધો (ગુજરાતી / English)..." "Search in %s..." -}}
   {{- $activeScope := "home" -}}
   {{- $activeTitle := $allBooksLabel -}}
   {{- if and (not .IsHome) .FirstSection .FirstSection.Section -}}

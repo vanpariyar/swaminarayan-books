@@ -1,41 +1,61 @@
 /* global FlexSearch */
-// FlexSearch data plane. Builds per-book page + section indexes lazily on first
-// use per selected book scope, runs queries, and returns normalized results.
+// FlexSearch data plane. Builds per-language, per-book page + section indexes
+// lazily on first use. Supports searching any selected book (or "home" for all
+// books) in either plain English (IAST transliteration) or Gujarati script.
 // UI lives in search-dialog.js and consumes this via `window.hextraSearch`.
 
-// Render per-book search JSON assets for every book section in the current language.
-// {{ $scopes := dict }}
-// {{ $homeFile := printf "%s.home.search-data.json" .Language.Lang }}
-// {{ $homeData := resources.Get "json/search-data.json" | resources.ExecuteAsTemplate $homeFile site.Home }}
-// {{ if hugo.IsProduction }}
-//   {{ $homeData = $homeData | minify | fingerprint }}
-// {{ end }}
-// {{ $scopes = merge $scopes (dict "home" $homeData.RelPermalink) }}
-// {{ range site.Home.Sections }}
-//   {{ if .Section }}
-//     {{ $secFile := printf "%s.%s.search-data.json" $.Language.Lang .Section }}
-//     {{ $secData := resources.Get "json/search-data.json" | resources.ExecuteAsTemplate $secFile . }}
-//     {{ if hugo.IsProduction }}
-//       {{ $secData = $secData | minify | fingerprint }}
+// Render per-book search JSON assets for every language and book section.
+// {{ $langScopes := dict }}
+// {{ range site.Sites }}
+//   {{ $lang := .Language.Lang }}
+//   {{ $scopes := dict }}
+//   {{ range .Home.Sections.ByWeight }}
+//     {{ if .Section }}
+//       {{ $secFile := printf "%s.%s.search-data.json" $lang .Section }}
+//       {{ $secData := resources.Get "json/search-data.json" | resources.ExecuteAsTemplate $secFile . }}
+//       {{ if hugo.IsProduction }}
+//         {{ $secData = $secData | minify | fingerprint }}
+//       {{ end }}
+//       {{ $scopes = merge $scopes (dict .Section $secData.RelPermalink) }}
 //     {{ end }}
-//     {{ $scopes = merge $scopes (dict .Section $secData.RelPermalink) }}
 //   {{ end }}
+//   {{ $langScopes = merge $langScopes (dict $lang $scopes) }}
 // {{ end }}
 
 (function () {
-  const searchDataURLs = JSON.parse('{{ $scopes | jsonify }}');
+  const currentLang = '{{ .Language.Lang }}';
+  const langSearchURLs = JSON.parse('{{ $langScopes | jsonify }}');
+  const currentScopesMap = langSearchURLs[currentLang] || {};
+  const bookScopes = Object.keys(currentScopesMap);
   const indexCache = new Map();
 
   function getDefaultScope() {
     const dialog = document.getElementById('hextra-search-dialog');
     const s = dialog && dialog.dataset ? dialog.dataset.defaultScope : '';
-    return s && searchDataURLs[s] ? s : 'home';
+    if (s === 'home') return 'home';
+    return s && currentScopesMap[s] ? s : 'home';
+  }
+
+  /**
+   * Determines which language indexes to query based on script present in query
+   * so plain-English searches work on every book even on the Gujarati site.
+   * @param {string} query
+   * @returns {string[]}
+   */
+  function getQueryLangs(query) {
+    const hasLatin = /[A-Za-z]/.test(query);
+    const hasIndic = /[\u0A80-\u0AFF\u0900-\u097F]/.test(query);
+    const langs = [];
+    if (hasLatin && langSearchURLs.en) langs.push('en');
+    if (hasIndic && langSearchURLs.gj) langs.push('gj');
+    if (!langs.length) langs.push(currentLang);
+    return langs;
   }
 
   /**
    * Normalizes transliterated IAST and plain-English phonetic variants
-   * (e.g. shri/śrī, krishna/kṛṣṇa, chintamani/cintāmaṇi, swami/svāmī)
-   * while preserving Gujarati script (\u0A80-\u0AFF).
+   * (e.g. shri/śrī, krishna/kṛṣṇa, chintamani/cintāmaṇi, gadhda/gaḍhaḍā,
+   * vachnamrut/vacanāmṛt) while preserving Gujarati script (\u0A80-\u0AFF).
    */
   const tokenRegex = new RegExp(
     '[\u{4E00}-\u{9FFF}\u{3040}-\u{309F}\u{30A0}-\u{30FF}\u{AC00}-\u{D7A3}\u{3400}-\u{4DBF}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B73F}\u{2B740}-\u{2B81F}\u{2B820}-\u{2CEAF}\u{2CEB0}-\u{2EBEF}\u{30000}-\u{3134F}\u{31350}-\u{323AF}\u{2EBF0}-\u{2EE5F}\u{F900}-\u{FAFF}\u{2F800}-\u{2FA1F}]|[0-9A-Za-z\u{0A80}-\u{0AFF}а-яÀ-ſЀ-ӿ؀-ۿঀ-৿Ḁ-ỿ֐-׿]+',
@@ -54,20 +74,31 @@
       .replace(/oo/g, 'u')
       .replace(/ee/g, 'i')
       .replace(/aa/g, 'a')
-      .replace(/([bcdfghjklmnpqrstvxyz])r[iu]/g, '$1r');
+      .replace(/([bcdfghjklmnpqrstvxyz])r[iu]/g, '$1r')
+      // Match Gujarati schwa-dropped Latin spellings (krishna/kṛṣṇanā, gadhda/gadhada, bhaktchintamani/bhaktacintāmaṇi, vachnamrut/vacanāmṛt)
+      .replace(/[a-z]{5,}/g, (w) => w[0] + w.slice(1).replace(/a/g, ''));
     return s.match(tokenRegex) || [];
   }
 
   /**
-   * Preloads and caches the FlexSearch index for the given book scope.
+   * Preloads and caches the FlexSearch index for a single (lang, book) scope.
+   * Passing "home" resolves immediately so all book indexes load only when queried.
    * @param {string} [scope]
-   * @returns {Promise<Object>}
+   * @param {string} [lang]
+   * @returns {Promise<Object|null>}
    */
-  function preloadIndex(scope) {
-    const key = scope && searchDataURLs[scope] ? scope : getDefaultScope();
-    if (indexCache.has(key)) return indexCache.get(key);
+  function preloadIndex(scope, lang) {
+    const targetLang = lang && langSearchURLs[lang] ? lang : currentLang;
+    const urls = langSearchURLs[targetLang] || {};
+    const key = scope === 'home'
+      ? 'home'
+      : (scope && urls[scope] ? scope : getDefaultScope());
+    if (key === 'home' || !urls[key]) return Promise.resolve(null);
 
-    const searchDataURL = searchDataURLs[key];
+    const cacheKey = `${targetLang}:${key}`;
+    if (indexCache.has(cacheKey)) return indexCache.get(cacheKey);
+
+    const searchDataURL = urls[key];
     const attempt = (async () => {
       const tokenize = '{{- site.Params.search.flexsearch.tokenize | default "forward" -}}';
 
@@ -176,31 +207,29 @@
     })();
 
     const wrapped = attempt.catch((err) => {
-      if (indexCache.get(key) === wrapped) indexCache.delete(key);
+      if (indexCache.get(cacheKey) === wrapped) indexCache.delete(cacheKey);
       throw err;
     });
-    indexCache.set(key, wrapped);
+    indexCache.set(cacheKey, wrapped);
     return wrapped;
   }
 
   /**
-   * Run the FlexSearch query against the loaded indexes and return sorted results.
+   * Run the FlexSearch query against one book's indexes and return raw groups with score metadata.
    * @param {string} query
    * @param {Object} indexes
    * @returns {Array}
    */
-  function performSearch(query, { pageIndex, sectionIndex }) {
+  function queryBookGroups(query, { pageIndex, sectionIndex }) {
     const maxPageResults = parseInt('{{- site.Params.search.flexsearch.maxPageResults | default 25 -}}', 10);
     const maxSectionResults = parseInt('{{- site.Params.search.flexsearch.maxSectionResults | default 10 -}}', 10);
     const rawPageResults = pageIndex.search(query, maxPageResults, { enrich: true, suggest: true });
     const pageResults = (rawPageResults && rawPageResults[0] && rawPageResults[0].result) || [];
 
     const groups = [];
-    const pageTitleMatches = {};
-
     for (let i = 0; i < pageResults.length; i++) {
       const result = pageResults[i];
-      pageTitleMatches[i] = 0;
+      let titleScore = 0;
 
       const rawSectionResults = sectionIndex.search(query, {
         enrich: true,
@@ -211,6 +240,7 @@
       const occurred = {};
       const group = {
         _page_rk: i,
+        _titleScore: 0,
         route: '',
         title: result.doc.title,
         breadcrumbs: result.doc.breadcrumbs || [],
@@ -220,10 +250,7 @@
       const nResults = Math.min(sectionResults.length, maxSectionResults);
       for (let j = 0; j < nResults; j++) {
         const { doc } = sectionResults[j];
-        const isMatchingTitle = doc.display !== undefined;
-        if (isMatchingTitle) {
-          pageTitleMatches[i]++;
-        }
+        if (doc.display !== undefined) titleScore++;
         const { url, title } = doc;
         const content = doc.display || doc.content;
 
@@ -237,36 +264,57 @@
         });
       }
 
+      group._titleScore = titleScore;
       if (group.matches.length) groups.push(group);
     }
 
+    return groups.sort((a, b) => {
+      if (b._titleScore !== a._titleScore) return b._titleScore - a._titleScore;
+      return a._page_rk - b._page_rk;
+    });
+  }
+
+  function assignOptionIds(groups) {
     let optionId = 0;
-    return groups
-      .sort((a, b) => {
-        if (pageTitleMatches[a._page_rk] !== pageTitleMatches[b._page_rk]) {
-          return pageTitleMatches[b._page_rk] - pageTitleMatches[a._page_rk];
-        }
-        return a._page_rk - b._page_rk;
-      })
-      .map((res) => ({
+    return groups.map((res) => ({
+      id: `hextra-search-opt-${optionId++}`,
+      route: res.route,
+      title: res.title,
+      breadcrumbs: res.breadcrumbs,
+      matches: res.matches.map((match) => ({
         id: `hextra-search-opt-${optionId++}`,
-        route: res.route,
-        title: res.title,
-        breadcrumbs: res.breadcrumbs,
-        matches: res.matches.map((match) => ({
-          id: `hextra-search-opt-${optionId++}`,
-          route: match.route,
-          title: match.title,
-          content: match.content,
-        })),
-      }));
+        route: match.route,
+        title: match.title,
+        content: match.content,
+      })),
+    }));
   }
 
   window.hextraSearch = {
     preload: preloadIndex,
     async search(query, scope) {
-      const indexes = await preloadIndex(scope);
-      return performSearch(query, indexes);
+      const key = scope || getDefaultScope();
+      const targetLangs = getQueryLangs(query);
+      const scopesToQuery = key === 'home' ? bookScopes : [key];
+      const maxTotal = parseInt('{{- site.Params.search.flexsearch.maxPageResults | default 25 -}}', 10);
+
+      const pairs = [];
+      targetLangs.forEach((lang) => {
+        scopesToQuery.forEach((s) => {
+          pairs.push(preloadIndex(s, lang));
+        });
+      });
+
+      const loaded = await Promise.all(pairs);
+      const combined = [];
+      loaded.forEach((indexes) => {
+        if (indexes) combined.push(...queryBookGroups(query, indexes));
+      });
+      combined.sort((a, b) => {
+        if (b._titleScore !== a._titleScore) return b._titleScore - a._titleScore;
+        return a._page_rk - b._page_rk;
+      });
+      return assignOptionIds(combined.slice(0, maxTotal));
     },
   };
 })();
