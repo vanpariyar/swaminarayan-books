@@ -6,7 +6,7 @@
 
 // Render per-book search JSON assets for every language and book section.
 // {{ $langScopes := dict }}
-// {{ range site.Sites }}
+// {{ range hugo.Sites }}
 //   {{ $lang := .Language.Lang }}
 //   {{ $scopes := dict }}
 //   {{ range .Home.Sections.ByWeight }}

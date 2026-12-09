@@ -3,6 +3,14 @@ title: "Swaminarayan Books"
 layout: hextra-home
 ---
 
+{{< hextra/hero-container
+  image="/home-banner.jpeg"
+  imageTitle="Bhagwan Swaminarayan"
+  imageWidth="320"
+  imageHeight="320"
+  imageClass="hx:inline-block hx:rounded-full hx:overflow-hidden hx:shadow-lg"
+  class="hx:items-center hx:mb-8"
+>}}
 {{< hextra/hero-headline >}}
   Swaminarayan Books
 {{< /hextra/hero-headline >}}
@@ -13,11 +21,12 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 </div>
 
-<div class="hx:mb-8 hx:flex hx:flex-wrap hx:gap-3">
+<div class="hx:flex hx:flex-wrap hx:gap-3">
   {{< hextra/hero-button text="Read Bhakta Chintamani" link="bhakta-chintamani" >}}
   {{< hextra/hero-button text="Read Vachnamrut" link="vachnamrut" >}}
   {{< hextra/hero-button text="Read Hari Smruti" link="hari-smruti" >}}
 </div>
+{{< /hextra/hero-container >}}
 
 {{< cards >}}
   {{< card link="bhakta-chintamani" title="Bhakta Chintamani (164 Prakrans)" subtitle="Composed by Sadguru Niṣkuḷānand Svāmī — full IAST transliteration with one Prakran per article and instant search." icon="book-open" >}}

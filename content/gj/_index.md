@@ -3,6 +3,14 @@ title: "સ્વામિનારાયણ પુસ્તકો"
 layout: hextra-home
 ---
 
+{{< hextra/hero-container
+  image="/home-banner.jpeg"
+  imageTitle="ભગવાન શ્રી સ્વામિનારાયણ"
+  imageWidth="320"
+  imageHeight="320"
+  imageClass="hx:inline-block hx:rounded-full hx:overflow-hidden hx:shadow-lg"
+  class="hx:items-center hx:mb-8"
+>}}
 {{< hextra/hero-headline >}}
   સ્વામિનારાયણ પુસ્તકો
 {{< /hextra/hero-headline >}}
@@ -13,10 +21,11 @@ layout: hextra-home
 {{< /hextra/hero-subtitle >}}
 </div>
 
-<div class="hx:mb-8 hx:flex hx:flex-wrap hx:gap-3">
+<div class="hx:flex hx:flex-wrap hx:gap-3">
   {{< hextra/hero-button text="ભક્તચિંતામણિ વાંચો" link="bhakta-chintamani" >}}
   {{< hextra/hero-button text="English Transliteration" link="en/bhakta-chintamani" >}}
 </div>
+{{< /hextra/hero-container >}}
 
 {{< cards >}}
   {{< card link="bhakta-chintamani" title="ભક્તચિંતામણિ (૧૬૪ પ્રકરણ)" subtitle="સદ્ગુરુ નિષ્કુળાનંદ સ્વામી વિરચિત — દરેક પ્રકરણ સ્વતંત્ર લેખ રૂપે, ગુજરાતી અને અંગ્રેજી (IAST) શોધ સાથે." icon="book-open" >}}

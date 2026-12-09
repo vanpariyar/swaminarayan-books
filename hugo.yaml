@@ -28,7 +28,7 @@ markup:
 module:
   hugoVersion:
     extended: true
-    min: "0.146.0"
+    min: "0.171.2"
   mounts:
     - source: assets
       target: assets
@@ -39,8 +39,8 @@ module:
 
 languages:
   gj:
-    languageName: ગુજરાતી
-    languageCode: gu-IN
+    label: ગુજરાતી
+    locale: gu-IN
     contentDir: content/gj
     weight: 1
     title: સ્વામિનારાયણ પુસ્તકો
@@ -79,8 +79,8 @@ languages:
             icon: github
 
   en:
-    languageName: English
-    languageCode: en-US
+    label: English
+    locale: en-US
     contentDir: content/en
     weight: 2
     title: Swaminarayan Books

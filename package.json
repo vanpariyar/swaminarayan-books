@@ -6,9 +6,9 @@
   "license": "MIT",
   "scripts": {
     "prestart": "npm run clean",
-    "start": "exec-bin node_modules/.bin/hugo/hugo server --bind=0.0.0.0 --disableFastRender",
+    "start": "hugo server --bind=0.0.0.0 --disableFastRender",
     "prebuild": "npm run clean",
-    "build": "exec-bin node_modules/.bin/hugo/hugo --gc --minify",
+    "build": "hugo --gc --minify",
     "build:preview": "npm run build -D -F",
     "clean": "shx rm -rf public resources",
     "lint": "npm run -s lint:scripts && npm run -s lint:styles && npm run -s lint:markdown",
@@ -16,22 +16,17 @@
     "lint:styles": "stylelint \"assets/css/**/*.css\"",
     "lint:markdown": "markdownlint-cli2 \"*.md\" \"content/**/*.md\"",
     "lint:markdown-fix": "markdownlint-cli2-fix \"*.md\" \"content/**/*.md\"",
-    "server": "exec-bin node_modules/.bin/hugo/hugo server",
+    "server": "hugo server",
     "test": "npm run -s lint",
-    "check": "exec-bin node_modules/.bin/hugo/hugo version",
-    "postinstall": "hugo-installer --version otherDependencies.hugo --extended --destination node_modules/.bin/hugo"
+    "check": "hugo version"
   },
   "devDependencies": {
     "eslint": "^8.57.1",
-    "exec-bin": "^1.0.0",
     "flexsearch": "^0.8.212",
-    "hugo-installer": "^4.0.1",
+    "hugo-extended": "^0.171.2",
     "markdownlint-cli2": "^0.4.0",
     "shx": "^0.3.4",
     "stylelint": "^17.11.0",
     "stylelint-config-standard-scss": "^17.0.0"
-  },
-  "otherDependencies": {
-    "hugo": "0.152.2"
   }
 }
