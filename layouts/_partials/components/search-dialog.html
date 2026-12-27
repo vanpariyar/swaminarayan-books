@@ -1,8 +1,8 @@
 {{- if (site.Params.search.enable | default true) -}}
-  {{- $isGj := eq .Language.Lang "gj" -}}
-  {{- $scopeLabel := cond $isGj "પુસ્તક:" "Book:" -}}
-  {{- $allBooksLabel := cond $isGj "બધાં પુસ્તકો" "All Books" -}}
-  {{- $inPlaceholderTpl := cond $isGj "%sમાં શોધો (ગુજરાતી / English)..." "Search in %s..." -}}
+  {{- $lang := .Language.Lang -}}
+  {{- $scopeLabel := cond (eq $lang "gj") "પુસ્તક:" (cond (eq $lang "hi") "पुस्तक:" "Book:") -}}
+  {{- $allBooksLabel := cond (eq $lang "gj") "બધાં પુસ્તકો" (cond (eq $lang "hi") "सभी पुस्तकें" "All Books") -}}
+  {{- $inPlaceholderTpl := cond (eq $lang "gj") "%sમાં શોધો (ગુજરાતી / English)..." (cond (eq $lang "hi") "%s में खोजें (हिन्दी / English)..." "Search in %s...") -}}
   {{- $activeScope := "home" -}}
   {{- $activeTitle := $allBooksLabel -}}
   {{- if and (not .IsHome) .FirstSection .FirstSection.Section -}}

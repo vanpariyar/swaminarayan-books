@@ -44,10 +44,15 @@
    */
   function getQueryLangs(query) {
     const hasLatin = /[A-Za-z]/.test(query);
-    const hasIndic = /[\u0A80-\u0AFF\u0900-\u097F]/.test(query);
+    const hasGujarati = /[\u0A80-\u0AFF]/.test(query);
+    const hasDevanagari = /[\u0900-\u097F]/.test(query);
     const langs = [];
     if (hasLatin && langSearchURLs.en) langs.push('en');
-    if (hasIndic && langSearchURLs.gj) langs.push('gj');
+    if (hasGujarati && langSearchURLs.gj) langs.push('gj');
+    if (hasDevanagari) {
+      if (langSearchURLs.hi) langs.push('hi');
+      if (langSearchURLs.gj) langs.push('gj');
+    }
     if (!langs.length) langs.push(currentLang);
     return langs;
   }

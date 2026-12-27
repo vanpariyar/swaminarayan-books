@@ -62,6 +62,43 @@ languages:
         - name: શ્રીહરિલીલા કલ્પતરુ
           pageRef: /shriharilila-kalpataru
           weight: 35
+        - name: બાલચરિત્ર
+          pageRef: /bal-charitra
+          weight: 38
+        - name: Search
+          weight: 40
+          params:
+            type: search
+        - name: Language
+          weight: 50
+          params:
+            type: language-switch
+            label: true
+        - name: Theme
+          weight: 60
+          params:
+            type: theme-toggle
+        - name: GitHub
+          url: "https://github.com/vanpariyar/swaminarayan-books"
+          weight: 70
+          params:
+            icon: github
+
+  hi:
+    label: हिन्दी
+    locale: hi-IN
+    contentDir: content/hi
+    weight: 3
+    title: स्वामिनारायण पुस्तकें
+    params:
+      navbar:
+        displayTitle: true
+        displayLogo: false
+    menu:
+      main:
+        - name: बालचरित्र
+          pageRef: /bal-charitra
+          weight: 38
         - name: Search
           weight: 40
           params:
@@ -105,6 +142,9 @@ languages:
         - name: Shriharilila Kalpataru
           pageRef: /shriharilila-kalpataru
           weight: 35
+        - name: Bal Charitra
+          pageRef: /bal-charitra
+          weight: 38
         - name: Search
           weight: 40
           params:
@@ -125,7 +165,7 @@ languages:
             icon: github
 
 params:
-  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, Vachnamrut, and Shriharilila Kalpataru in Gujarati and English transliteration."
+  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, Vachnamrut, Shriharilila Kalpataru, and Bal Charitra in Gujarati and English transliteration."
   googleAdsense: "ca-pub-5659963957549282"
   googleAdSlot: "XXXXXXXXXX" # Replace with your numeric AdSense ad-slot ID
 
