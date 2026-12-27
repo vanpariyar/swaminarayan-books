@@ -35,5 +35,5 @@ layout: hextra-home
   {{< card link="vachnamrut" title="Vachnamrut (262 Discourses)" subtitle="All 9 Prakaraṇs of Bhagavān Śrī Svāminārāyaṇ’s discourses (plus Parathāro and Khagoḷ-Bhūgoḷ) in IAST transliteration." icon="document-text" >}}
   {{< card link="hari-smruti" title="Hari Smruti (7 Prakrans)" subtitle="Composed by Sadguru Niṣkuḷānand Muni — all 7 Cintāmaṇi Prakrans in IAST transliteration with instant search." icon="sparkles" >}}
   {{< card link="shriharilila-kalpataru" title="Shriharilila Kalpataru (12 Skandhas, 648 Adhyāyas)" subtitle="Composed by Ādi Ācārya Śrī Raghuvīrajī Mahārāj — Parts 1–4 merged complete, with Sanskrit verses and Gujarati translation in IAST." icon="library" >}}
-  {{< card link="bal-charitra" title="Bal Charitra (101 Adhyāyas)" subtitle="Composed by Sadguru Bhūmānand Svāmī — all 101 Adhyāyas of Śrīhari's childhood līlās, vanavicharaṇ, and Caraṇ-Cihna in IAST." icon="sparkles" >}}
+  {{< card link="bal-charitra" title="Bal Charitra (101 Adhyāyas)" subtitle="Composed by Sadguru Bhūmānand Svāmī — all 101 Adhyāyas of Śrīhari's childhood līlās, vanavicharaṇ, and Caraṇ-Cihna in English translation." icon="sparkles" >}}
 {{< /cards >}}

@@ -15,7 +15,7 @@ On another day, Ghanaśyām Mahārāj took several of His fellow students to Rā
 > *Candra Sūrya ne Tripurāra, evā bhāse che Dharmakumāra.*
 > *Koī kahe Naravīra che eja, jone kevuṁ jhaḷake che teja.*
 
-*(Some behold Him in the form of Rāma, and some in the form of Kṛṣṇa; some see Vāmana and Paraśurāma, while others see Varāha and dark-hued Nṛsiṁha. Some behold Haṁsa and Hayagrīva within their hearts, and gazing upon Him, people are overcome with amazement. Like the Moon, the Sun, and Tripurāri Śiva—so appears Dharmakumāra. Some exclaim, "He Himself is Naravīra—behold how brilliantly His radiance shines!")*
+(Some behold Him in the form of Rāma, and some in the form of Kṛṣṇa; some see Vāmana and Paraśurāma, while others see Varāha and dark-hued Nṛsiṁha. Some behold Haṁsa and Hayagrīva within their hearts, and gazing upon Him, people are overcome with amazement. Like the Moon, the Sun, and Tripurāri Śiva—so appears Dharmakumāra. Some exclaim, "He Himself is Naravīra—behold how brilliantly His radiance shines!")
 
 Thus revealing His transcendent majesty to all, He returned home, and the students related the account of that divine glory to Bhaktimātā before going to their homes.
 
