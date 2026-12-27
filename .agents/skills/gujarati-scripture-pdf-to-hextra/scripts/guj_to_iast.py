@@ -78,6 +78,22 @@ PROPER_NAMES = {
     'bhaktacintāmaṇi': 'Bhaktacintāmaṇi',
     'vacanāmṛt': 'Vacanāmṛt',
     'harismṛti': 'Harismṛti',
+    'śrīharilīlākalpataru': 'Śrīharilīlākalpataru',
+    'śrīharilīlā': 'Śrīharilīlā',
+    'kalpataru': 'Kalpataru',
+    'raghuvīrajī': 'Raghuvīrajī',
+    'raghuvīrācārya': 'Raghuvīrācārya',
+    'pavitrānand': 'Pavitrānand',
+    'śukānand': 'Śukānand',
+    'abhayasiṁha': 'Abhayasiṁha',
+    'mānasiṁha': 'Mānasiṁha',
+    'acintyānand': 'Acintyānand',
+    'bhagavatprasādajī': 'Bhagavatprasādajī',
+    'ānandasvarūpadās': 'Ānandasvarūpadās',
+    'sardhār': 'Sardhār',
+    'vṛttālay': 'Vṛttālay',
+    'jīrṇadurga': 'Jīrṇadurga',
+    'durgapur': 'Durgapur',
     'kṛṣṇa': 'Kṛṣṇa',
     'harikṛṣṇa': 'Harikṛṣṇa',
 }
@@ -132,7 +148,7 @@ def dev_word_to_iast(word: str) -> str:
             else:
                 out.append(c_str + 'a')
             i = j
-        elif ch == '\u0902':
+        elif ch == '\u0901' or ch == '\u0902':
             nxt = word[i + 1] if (i + 1 < n and word[i + 1] in DEV_CONSONANT_IAST) else ''
             out.append(_dev_nasal_for_next(nxt))
             i += 1
@@ -150,6 +166,8 @@ def dev_word_to_iast(word: str) -> str:
             i += 1
         elif ch == '॥':
             out.append('||')
+            i += 1
+        elif ch in DEV_MATRA_IAST or ch == '\u094D':
             i += 1
         else:
             out.append(ch)
@@ -203,7 +221,7 @@ def guj_word_to_iast(word: str) -> str:
             else:
                 tokens.append(('CA', c_str, is_conjunct))
             i = j
-        elif ch == '\u0A82':
+        elif ch == '\u0A81' or ch == '\u0A82':
             nxt_cons = word[i + 1] if (i + 1 < n and word[i + 1] in CONSONANT_IAST) else ''
             tokens.append(('N', nasal_for_next(nxt_cons), False))
             i += 1

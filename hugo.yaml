@@ -59,6 +59,9 @@ languages:
         - name: હરિ સ્મૃતિ
           pageRef: /hari-smruti
           weight: 30
+        - name: શ્રીહરિલીલા કલ્પતરુ
+          pageRef: /shriharilila-kalpataru
+          weight: 35
         - name: Search
           weight: 40
           params:
@@ -99,6 +102,9 @@ languages:
         - name: Hari Smruti
           pageRef: /hari-smruti
           weight: 30
+        - name: Shriharilila Kalpataru
+          pageRef: /shriharilila-kalpataru
+          weight: 35
         - name: Search
           weight: 40
           params:
@@ -119,7 +125,7 @@ languages:
             icon: github
 
 params:
-  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, and Vachnamrut in Gujarati and English transliteration."
+  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, Vachnamrut, and Shriharilila Kalpataru in Gujarati and English transliteration."
   googleAdsense: "ca-pub-5659963957549282"
   googleAdSlot: "XXXXXXXXXX" # Replace with your numeric AdSense ad-slot ID
 

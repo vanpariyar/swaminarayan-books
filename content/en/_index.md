@@ -17,7 +17,7 @@ layout: hextra-home
 
 <div class="hx:mt-4 hx:mb-6">
 {{< hextra/hero-subtitle >}}
-  Digital library of sacred Swaminarayan scriptures — read Vachnamrut, Bhakta Chintamani, and Hari Smruti in Romanized (IAST) English transliteration and Gujarati, with instant book-scoped search.
+  Digital library of sacred Swaminarayan scriptures — read Vachnamrut, Bhakta Chintamani, Hari Smruti, and Shriharilila Kalpataru in Romanized (IAST) English transliteration and Gujarati, with instant book-scoped search.
 {{< /hextra/hero-subtitle >}}
 </div>
 
@@ -25,6 +25,7 @@ layout: hextra-home
   {{< hextra/hero-button text="Read Bhakta Chintamani" link="bhakta-chintamani" >}}
   {{< hextra/hero-button text="Read Vachnamrut" link="vachnamrut" >}}
   {{< hextra/hero-button text="Read Hari Smruti" link="hari-smruti" >}}
+  {{< hextra/hero-button text="Read Shriharilila Kalpataru" link="shriharilila-kalpataru" >}}
 </div>
 {{< /hextra/hero-container >}}
 
@@ -32,4 +33,5 @@ layout: hextra-home
   {{< card link="bhakta-chintamani" title="Bhakta Chintamani (164 Prakrans)" subtitle="Composed by Sadguru Niṣkuḷānand Svāmī — full IAST transliteration with one Prakran per article and instant search." icon="book-open" >}}
   {{< card link="vachnamrut" title="Vachnamrut (262 Discourses)" subtitle="All 9 Prakaraṇs of Bhagavān Śrī Svāminārāyaṇ’s discourses (plus Parathāro and Khagoḷ-Bhūgoḷ) in IAST transliteration." icon="document-text" >}}
   {{< card link="hari-smruti" title="Hari Smruti (7 Prakrans)" subtitle="Composed by Sadguru Niṣkuḷānand Muni — all 7 Cintāmaṇi Prakrans in IAST transliteration with instant search." icon="sparkles" >}}
+  {{< card link="shriharilila-kalpataru" title="Shriharilila Kalpataru (12 Skandhas, 648 Adhyāyas)" subtitle="Composed by Ādi Ācārya Śrī Raghuvīrajī Mahārāj — Parts 1–4 merged complete, with Sanskrit verses and Gujarati translation in IAST." icon="library" >}}
 {{< /cards >}}
