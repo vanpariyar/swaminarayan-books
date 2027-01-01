@@ -1,0 +1,38 @@
+---
+title: "Caritra 225: Ratā basiyānuṁ traṇ janmanuṁ alaukik ākhyān"
+linkTitle: "225. Ratā basiyānuṁ traṇ janmanuṁ alaukik ākhyān"
+description: "Ratā basiyānuṁ traṇ janmanuṁ alaukik ākhyān"
+weight: 62
+---
+
+> **Location:** Lākhubāīnāṁ khoraḍāṁ kahevāy che, te jagyāe sādhunī dharamaśāḷā hatī. te jagyāe mahārāje kareluṁ
+
+Ek divase jīvā khācaranī pāṭīmāṁ sādhunī dharamaśāḷā hatī, tyāṁ svarūpānandasvāmī, vyāpakānandasvāmī, akhaṇḍānandasvāmī moṭā tathā govindasvāmī moṭā, caitanyānandasvāmī, Brahmānand Svāmī, muktānandasvāmī, nityānandasvāmī, ānandasvāmī, bhāyātmānand Svāmī, moṭā yogānandasvāmī, naronārāyaṇānandasvāmī, paramacaitanyānandasvāmī, moṭā pūraṇānandasvāmī, paramānandasvāmī, narasiṁhānandasvāmī, niṣkuḷānandasvāmī, śrīpāt devānandasvāmī vigere sādhumaṇḍaḷ tyāṁ rahetāṁ. ane Mahārāj te vakhate dādā khācaranā darabāramāṁ akṣaraoraḍīe rahetā. ane rātre sādhunī dharamaśāḷāe besavā jatā. tyāṁ ekek prakāranī vāto karatā.
+
+Ek divas sādhunī dharamaśāḷāe Mahārāj padhāryā hatā. tyāṁ nautam mahā ramaṇīk ek māñcaḍo mañc jevo dharamaśāḷānā phaḷīmāṁ nāṅkhyo hato. te upar vāghāmbar eṭale sāvajanuṁ cāmbaḍuṁ nākhyuṁ hatuṁ ane te heṭhe mṛgacarmano ūnano bharelo cākaḷo nākhyo hato. te upar Mahārāj virājamān thayā hatā.
+
+Te vakhat rājabāīno sago "rato basiyo' nāmano ek kāṭhī hato. tenī avasthā pandar-soḷ varasanī hatī. te divase te rato basiyo māñcaḍā upar mahārājanī sāthe beṭho hato. te vakhat jīvo khācar, muḷu khācar, ebhal khācar e sarve Mahārāj pāse vāto sāmbhaḷavā āvyā hatā. te mahārājane page lāgī ratā basiyāne Mahārāj sāthe beṭho bhāḷī jīvo khācar kahe je, “ā nādār kāṭhī ā Mahārāj bhego śā sāru beṭho?”
+
+Pachī Mahārāj hasyā ne kahe je, “e rato basiyo cakravartī rājā hato. ane pachī potānā pāpathī brahmarākṣas thayo hato, ne vanamāṁ pharato hato, ne tyāṁ je māṇas nīkaḷe teno bhakṣa kare. ame vanamāṁ pharatā te vakhate ame bhūlā paḍyā hatā. ne te dhūṇī saḷagāvī sūto hato. (te) tenā brahmarandhramāṁ ame pāṭu mārī. pachī ūbho thaī teṇe amane bhakṣa karavāno vicār karyo, paṇ pāṭu vāgavāthī bhakṣa karavānī śakti tene rahī nahīṁ. ane tharathar dhrūjavā lāgyo.
+
+Ne pachī te bolyo. (Mahārāj kahe, have te rato pote ja kaheśe) "bol śuṁ ratā bolyo?” eṭale rato basiyo kahe je, “Mahārāj, huṁ em bolyo ke be brāhmaṇ mārā rājamāṁ mahā pavitra vaḍhyā ne mārā pāse insāph karāvavā āvyā. tene kanyā-vigrahano ḍakhalo hato. eṭale meṁ kanyānā bāpano pakṣa līdho. tethī makanadev eve nāme karīne brāhmaṇ kanyāno sāsaro hato, teṇe mane sarāp āpyo ke, "he rājā! ājathī nav mahine tuṁ brahmarākṣas thā.' pachī tenā sāmā pakṣavāḷo vijayadev eve nāme karīne brāhmaṇ kanyāno pitā hato te kahe je, "he rājā, tane ghaṇe kāḷe saumya(sākṣāt) paramātmā Nārāyaṇ maḷaśe, te dī tāro mokṣa thāśe.'
+
+Pachī he jīvā khācar! huṁ nav mahine brahmarākṣas thayo. tyāṁ huṁ keṭalāk brahmarākṣas tathā keṭalīk brahmarākṣasīno rājā banyo hato. ek vakhat tamām rākṣaso ane rākṣasīo ek vaitāl nāme rākṣas tene maḷavā gayāṁ hatāṁ. ane tyāṁ teṇe nātameḷo karyo hato. ane huṁ tyāṁ na gayo. ane pachī mane kṣudhā vyāpī. evā vakhatamāṁ caturbhuj eve nāme karīne ek brāhmaṇano chokaro śivakāñcī-viṣṇukāñcīnī jātrāe jatāṁ mārā vanamāṁ bhūlo paḍī mārī pāse āvyo. tene meṁ pakaḍyo.
+
+Tyāre teṇe kahyuṁ ke, "huṁ mārī be benone paraṇāvavā vāste paisā meḷavavā sāru śivakāñcī-viṣṇukāñcīnā meḷā upar jāu chau. māṭe tuṁ māro bhakṣa na kar. nahi to tuṁ brahmarākṣas ghaṇā divas sudhī rahīś. ne tāro deh kyāṁī cālavānī śaktivāḷo nahi rahe, ne ajagaranī peṭhe paḍyo rahīś.' paṇ meṁ na mānyuṁ ne bhakṣa karyo. te vakhat mārā dehane cālavānī śakti rahī nahīṁ. mārā pāse rākṣaso ne rākṣasī hatāṁ. teṇe mārāmāṁ śakti na bhāḷī eṭale nāsī gayāṁ. pachī huṁ ḍharaḍāī māragamāṁ moḍhuṁ phāḍī paḍato, ne tyāṁ gujāro (karavā) jīvono bhakṣa karato. evā divas bhogavato. tyāṁ rātrīe mahārāje brahmarandhramāṁ pāṭu mārī. eṭale he jīvā khācar! ā manohar mūrtine bhakṣa karavānī mārī śakti rahī nahīṁ. ane meṁ kareluṁ pāp teno nāś thaī gayo, ne meṁ keṭalīk stuti karī.
+
+Pachī mane kahyuṁ ke, "jā, tuṁ satsaṅgane viśe avatār laīś.' pachī meṁ kahyuṁ ke, jyāṁ tame tyāṁ huṁ. eṭale mane paraco āpyo. tethī huṁ mārā dehano tyāg karī ā kāṭhīnā dehane pāmyo. ane janamyo ke mahārājanāṁ svarūpanuṁ mane akhaṇḍ darśan thayāṁ kare che. ne tane pāñc māṇase mānyo eṭale tuṁ jagatano bāpu kahevāṇo, paṇ huṁ koīnā tejamāṁ dabāī rahuṁ nahīṁ. māṭe huṁ nādār ke tuṁ? āv, taravāro laī jāṭake āvīe.” em kahī māñcaḍā uparathī ṭhekī ebhal khācaranī taravār laī phaḷīmāṁ kuṇḍāḷuṁ karī taravār kheñcī ūbho rahyo.
+
+Tyāre jīvo khācar kahe je, “tuṁ loṇṭhako ho to ā pīpaḷānuṁ pānaḍuṁ (mahādevanī) derīethī laī āv.” eṭale kahe je, “huṁ jo laī āvuṁ to tārī caḍavānī vāṅgaḷī ghoḍī lau.” pachī jīvā khācar kahe je, “hā, paṇ te pīpaḷāmāṁ hajāro bhūt rahe che, te tane khāī jaśe.”
+
+Pachī rato basiyo to taravār laī pīpaḷānuṁ pān levā cālyo. tyāre koīe śaṅkā karī ke, "e to gāmamānthī athavā orethī pān lāve to?' tyāre Mahārāj kahe, “lakṣmīrāmane ne becarane jovā mokalīe.” tyāre ānandasvāmī kahe ke, “lakṣmīrām to vaḷī bahu nādār che. ek vakhat ame rātre laghu karavā ūṭhyā, te vāḍāmāṁ jaīne pāchā āvyā ne kamāḍ dīdhuṁ. tyāṁ lakṣmīrām bahu binā ne dhrūjavā lāgyā. māṭe evāne śā sāru mokalo cho?”
+
+Tyāre Mahārāj kahe, “lakṣmīrām ne becar, e bey bhāī jāy che eṭale phīkar nahīṁ ane amārī koṭamāṁ hajārī phūlano hār che, te rato basiyo te Nīlakaṇṭh mahādevanā nandīne perāvato āve to sācuṁ mānaśo ke kem?” e sāmbhaḷī sarvee hā kahī. pachī mahārāje hār āpīne javānī ājñā āpī. te pādharo nadīmāṁ thaī derīe gayo. ne tyāṁ lakṣmīrām tathā becarane mahārāje hukam karyo ke, “ratāne pachavāḍe pachavāḍe cheṭe cheṭe cālajo.”
+
+Pachī rato basiyo derīe gayo tyāṁ hajāro bhūt bhāḷyāṁ. ane te bhūto tene page lāgyāṁ ane kahe je, “he ratanamūrti! tame amāro mokṣa karo.” pachī rato basiyo kahe je, “lyo varatamān dharāvuṁ.” pachī nadīmāṁ potiyā soto paḍyo ne pīpaḷānā oṭā upar caḍī gayo ane dīgambar thayo. ane pachī potiyuṁ nīcovī bhūtonā upar chāṇṭā nākhyā. (āvī rīte vartamān dharāvyāṁ.) ane jenā upar chāṇṭā paḍyā te tejanā bhaḍakā thaī tamām bhūto mokṣane pāmyāṁ. pachī pīpaḷā upar caḍī ek moṭuṁ ḍāḷakhuṁ pāḍī līdhuṁ ane pachī heṭho ūtarī dhūdhakāro karyo ke, “koīne kalyāṇ karāvavuṁ hoy to āvo.”
+
+Pachī tyānthī cālyo te pācho Mahārāj pāse āvyo. ane tamām thayel vṛttāntanī vāt karī. te ja pramāṇe becar tathā lakṣmīrāme vāt karī. pachī rato basiyo jīvā khācarane kahe je, “lāv nādār ghoḍī.” pachī ghoḍī choḍī lāvyā. pachī kahe je, “tuṁ pāpī cho māṭe tārī ghoḍī huṁ lau nahīṁ. mārā rom jevo paṇ tuṁ nathī.” pachī Mahārāj kahe je, “ratā basiyā! tame je māgo te āpīe.” te vakhate buḍho dhādhal tyāṁ beṭho hato ane te ratā basiyānī māno māmo thato. e ratāne ek kor laī gayo ane kahe je, “(mahārājanī) māṇakī ghoḍī māgya.”
+
+Pachī rato basiyo pācho āvyo ane kahe je, “he Mahārāj, mane be nāḷiyer ne śer sākar āpo. jo eṭaluṁ na māgīe to bhagavānanā vacanano aparādh thāy māṭe eṭaluṁ āpo.” pachī Mahārāj kahe je, “tane buḍhe dhādhale śuṁ kahyuṁ hatuṁ?” pachī kahe je, “eṇe to māṇakī ghoḍī māgavānuṁ kahyuṁ hatuṁ. ne e buḍho dhādhal ḍhuṇḍhiyo che ane tamāro dveṣī che ane ḍhuṇḍh māragano mūḷadvār che. māṭe e pāpīnuṁ kahyuṁ huṁ mānuṁ nahīṁ.”
+
+Pachī Mahārāj kahe je, “māgya, je māgya te āpīe.” tyāre kahe je, “āj bapore ā (jīvā khācar, buḍhā dhādhal vagere) kusaṅgīmānthī ā dehano tyāg thāy e māguṁ chuṁ.” pachī Mahārāj sādhuo pāse kīrtan bolāvavā lāgyā. ane āgalo divas śivarātrīno hato. pachī bapore paramahaṁsanī dharamaśāḷāmāṁ mahārājane bolāvyā ane rato basiyo paloṇṭhī vāḷī Mahārāj sāme beṭho, ne pachī dhyān karyuṁ eṭale brahmarandhra phāṭyuṁ ane deh paḍī gayo. pachī mahārāje saunī bheḷā jaī tenā dehano agnisaṁskār karyo ane enā dāḍāne divas sādhu tathā brāhmaṇ ek hajār jamāḍyā| evuṁ mahāmoṭuṁ caritra karyuṁ. ne jīvo khācar vismay pāmyā.||225||

@@ -65,6 +65,9 @@ languages:
         - name: બાલચરિત્ર
           pageRef: /bal-charitra
           weight: 38
+        - name: શ્રીજી મહારાજના ચરિત્રો
+          pageRef: /shriji-maharajna-charitro
+          weight: 39
         - name: Search
           weight: 40
           params:
@@ -145,6 +148,9 @@ languages:
         - name: Bal Charitra
           pageRef: /bal-charitra
           weight: 38
+        - name: Shriji Maharajna Charitro
+          pageRef: /shriji-maharajna-charitro
+          weight: 39
         - name: Search
           weight: 40
           params:
@@ -165,7 +171,7 @@ languages:
             icon: github
 
 params:
-  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, Vachnamrut, Shriharilila Kalpataru, and Bal Charitra in Gujarati and English transliteration."
+  description: "Digital library of sacred Swaminarayan scriptures — Bhakta Chintamani, Hari Smruti, Vachnamrut, Shriharilila Kalpataru, Bal Charitra, and Shriji Maharajna Charitro in Gujarati and English transliteration."
   googleAdsense: "ca-pub-5659963957549282"
   googleAdSlot: "XXXXXXXXXX" # Replace with your numeric AdSense ad-slot ID
 

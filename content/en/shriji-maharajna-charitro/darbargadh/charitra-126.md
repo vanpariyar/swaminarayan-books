@@ -1,0 +1,46 @@
+---
+title: "Caritra 126: Bhāvanagaranā rājā sāthe mahārājanī mulākāt ane saṁvād"
+linkTitle: "126. Bhāvanagaranā rājā sāthe mahārājanī mulākāt…"
+description: "Bhāvanagaranā rājā sāthe mahārājanī mulākāt ane saṁvād"
+weight: 126
+---
+
+Pachī bīje divase savāramāṁ so kāṭhīonā savār tathā so pārṣado, pāḷā tathā sādhu ne traṇ brahmacārīne sāthe laī Mahārāj ekadam traṇ pahoranī andar bhāvanagar pahoñcyā. ane tyāṁ jaī rūpābhāīne ghare ūtaryā. tyāre rūpābhāīe daṇḍavat karī mahārājane potāne ghare padharāvyā. e vakhat "svāminārāyaṇ bhagavān bhāvanagar āvyā che' evī rājāne khabar paḍī. eṭale rājāe dīvānane mokalī keṭalīk tarehathī baradās rakhāvī ane jamavā bābate rājāne tyāṁ āvavānī kheñc karī, parantu mahārāje jamavānī nā pāḍī. ane kahe je, “ame rūpābhāīne tyāṁ jamaśuṁ.” pachī keṭalīk sāmagrīothī mahārājanī baradās dīvān dvārā rājāe karāvī.
+
+Pachī Mahārāj dīvānane kahe je, “amāre atyāre rājāne maḷavuṁ che.” pachī dīvān kahe je, “e ja stuti karavā huṁ āvyo chuṁ. āj budhavāranī rāt che, māṭe kāl prabhātamāṁ ahīṁ rājā āvaśe.” tyāre Mahārāj kahe, “amāre to atyāre ja maḷavuṁ che.” pachī ghaṇī praṇipat karī mahārājanī māphī māṅgī dīvān kacerīmāṁ gayā.
+
+Pachī mahārāje snān karyuṁ. pachī caṇecīnī bhājī ne bājarānī bāṭī tathā ghaunī bāṭī ne ādānuṁ athāṇuṁ jamyā. upar dūdh, cokhā ne sākar jamyā. pachī caḷu karī rūpābhāīne prasādī āpīne rātre sūtā. prabhātamāṁ vahelā ūṭhī dātaṇ karī ūnā jaḷathī brahmacārīe navarāvyā ane vastra paherāvyāṁ. pachī sādhu, brahmacārī, kāṭhīonā asavār tathā pāḷā tamām taiyār thayā, tyāṁ rājāno bakṣī(amaladār) āvyo ne page lāgī kahe je, “he Mahārāj! rājā ahīṁyāṁ āve che.” tyāre Mahārāj kahe, “ame rājāne maḷavā tyāṁ āvaśuṁ.” em kahī māṇakī ghoḍīe caḍhyā. pachī bakṣī rājāne khabar karavā gayā.
+
+Ane Mahārāj bhāthīvāḷī ḍelīe thaī rājānā daravājā āgaḷ gayā. tyāṁ rājāe āvī daṇḍavat karyā. pachī Mahārāj ghoḍā parathī ūtaryā. tyāre rājā tathā rājānā kuṁvaro page lāgyā. pachī Mahārāj tamām māṇaso sahit temanā dīvānakhāne padhāryā. tyāre rājāe mahārājane gādī upar besāḍavā ghaṇo āgrah karyo. eṭale Mahārāj kahe je, “rājānī gādī par ame besatā nathī.” tyāṁ lakṣmaṇajīnuṁ daṣṭānt āpī kahyuṁ, “tenī upar besavāthī buddhi bagaḍī jāy.”
+
+Pachī rājāe bījī gādī maṅgāvī te upar mahārājane besāḍyā. ane mahārājane hāth joḍī praṇipat karī kahe je, “Mahārāj! lākh gunā māph karajo. meṁ koī halakā māṇas(jīvākhācar)nā kahevāthī gopīnāthajīnuṁ mandir karāvatāṁ harakat karī, paṇ tame antaryāmī cho ne tamāruṁ dhāryuṁ thāy che, te e mulakanā hākeme(bāṇavel sāhebe) hukam karī mandir karāvyuṁ. te bhagavān vinā thāy nahīṁ. ā tamārā jīvā khācar moṭā bhagat thaīne beṭhā che, teṇe uttamarājānā upar dveṣathī amane khoṭ khavarāvī che.
+
+Ane kāl ja ghelo dhādhal bāṇavel sāheb poliṭikal ejanṭa sāhebano hukam lāvyā. te amāre lakhī āpavuṁ paḍyuṁ ke, have mandir karavāmāṁ koī prakāranī harakat amāre karavī nahi. ane bhagavān sāthe je dveṣ kare che, te pācho paḍe che| paṇ vaḍāne vikār hoy ja nahīṁ. tame ahīṁyāṁ padhāryā. te mane suphaḷ karyo. māro darabār pavitra thayo. have gopīnāthajī mahārājanuṁ mandir sukhethī karo.” em kahī mandir karavāno lekh karī dīdho.
+
+Pachī Mahārāj bolyā ke, “rājāne kān hoy paṇ vicār na hoy. hajāro paramahaṁs māḷāo pherave che, temāṁ rājāne puṇya thāy che. ā to dādā khācaranī jagyāmāṁ dādā khācar mandir karāve che. tamāruṁ ek-be vighānuṁ diveliyuṁ(devanā dīvābattīnā divel māṭenuṁ khetar) paṇ tyāṁ nathī, topaṇ koīnā kahevāthī thāṇuṁ mūkī aṭakāv karyo. chatāṁ ame devane padharāvī vaḍatāl gayā. ane vāṁsethī dādo khācar sarakāramāṁ jaī hukam lāvyā ne dev padharāvyā, te bahu sāruṁ kām karyuṁ.
+
+Ane tamārī to murād joī, te jaś levo ek kor mūkī daī ūlaṭā dev na padharāvavā devā e koī hinduno Dharma nahīṁ| paṇ nārāyaṇanā hāthamāṁ sarva vāt che. te e rājāne raṅk kare ne raṅkane rājā **Kare. ne dhāryuṁ to nārāyaṇanuṁ thāy, jīvanuṁ dhāryuṁ thāy nahīṁ.** Māṭe ame e sāru ja āvyā chīe ke, jo tamārī marajī na hoy to ame tamārā rājamāṁ na āvīe| parantu dhāryuṁ tamāruṁ thatuṁ nathī, e to antaryāmīnuṁ thāy che. ane bhāu sāhebe amane amadāvādamānthī rajā āpī tyāre ame kahyuṁ ke, ame koī divas ahīṁ āvīe ke nahīṁ? tyāre te kahe je, "amāruṁ rāj na hoy tyāre āvajo.' pachī enuṁ rāj rahyuṁ tyāṁ sudhī ame gayā nahīṁ ne enuṁ rāj gayā pachī ame amadāvādamāṁ jaī Naranārāyaṇ dev padharāvyā. māṭe jem marajī hoy tem kaho.” em kahī mahārāje kaṭākṣathī rājānī sāmuṁ joyuṁ.
+
+## Rājānī stuti ane tene śrīkṛṣṇanāṁ darśan
+
+Pachī bhāvanagaranā rājā gadgad kaṇṭhathī keṭalīk stuti karī kahe je, “tame to bhagavān cho ne tamāruṁ dhāryuṁ thāy che. huṁ bhāu sāheb jevo pāpī nathī, huṁ to tamāro vecāṇ chuṁ. tamārā pratāpathī māruṁ rāj divase divase caḍatuṁ jāy che, māṭe mane kṣamā karo. ane dādā khācar ghaṇā bhāgyavān che je, tame tene gher raho cho. ane temanī baheno mahādevīo che ne bāl brahmacārī che. ane tamārī tathā paramahaṁsonī sevā uttamarājā kare che, te māṭe teo moṭā bhāgyavān che.” em kahī rājā mahārājanā caraṇāravindamāṁ paḍī page lāgyā.
+
+Tyāre mahārājane teṇe śrīkṛṣṇarūpe dekhyā. pachī mahārāje prasanna thaī rājānā māthe hāth mūkyo ne kahe je, “meṁ Gaḍhaḍā mandiramāṁ koṭhā karyā hoy to jovā āvo. meṁ to mandir karyuṁ che.” tyāre rājā kahe, “meṁ hajār vakhat jakh mārī(nakāmī mahenat karī pastāvuṁ paḍe evuṁ karyuṁ), have huṁ tyāṁ āvīś.” em kahī pratijñā karī. pachī kahe je, “he Mahārāj! tame mārī gādī par kem beṭhā nahīṁ? tum baḍiyā bāvā mārī gādī upar beṭhā hot to!!” pachī Mahārāj kahe je, “rājānī gādī vikār bharelī che, tethī te jogīone besavā yogya nathī.” tyāre rājā kahe je, “tame to pūraṇabrahma paramātmā cho, māṭe mārī gādī pavitra karo ane māre tyāṁ jamo.” paṇ mahārāje jamavānī nā pāḍī. pachī bhāre dāḍam mahārājane jamāḍī pote prasādī līdhī.
+
+Pachī Mahārāj ūṭhyā tyāre teṇe tyāṁ rahevānī tāṇ karī, paṇ mahārāje nā pāḍī. ane cālatī vakhate pharīne gādīe besavānī ghaṇī kheñc karī. pachī mahārāje gādī upar caraṇāravind mūkyāṁ. ane rājāe mahārājane darabāramāṁ pheravyā. pachī rājā māṁyalī ḍelī sudhī mahārājane vaḷāvavā āvyā. pachī sāṣṭāṅg daṇḍavat karī bhāvanagaranā rājā pāchā vaḷyā.
+
+## Mahārāje rastāmāṁ kandoīnuṁ kalyāṇ karyuṁ.
+
+Ane Mahārāj ghoḍīe caḍī rūpābhāīne tyāṁ jāvā cālyā. vacamāṁ ek kandoī sūtarapheṇīnī māṭalī āgaḷ mūkī mahārājane page lāgyo, ne daś rūpiyā bheṭ mūkyā ne be rūpiyā prasādīnā karāvyā. ne ek sāro rūmāl mahārājane āpī mahārājano rūmāl pote māgī līdho. te vakhate te kandoīne Mahārāj vāsudevarūpe caturbhuj jaṇāṇā. pachī Mahārāj kahe, “tāre śī matalab(svārtha) che?” tyāre te kahe je, “Mahārāj! mārā antakāḷ vakhate tame mane teḍavā āvajo, e matalab che.” tyāre mahārāje tene ante teḍavā āvavāno kol āpyo.
+
+Pachī divas ūgyā mor Mahārāj rūpābhāīne gher padhāryā. ane rājāe rūpābhāīne tyāṁ māṇaso vāste pakavān mokalāvyāṁ, te sarve jamyā ane Mahārāj dūdh, pauṁā ne sākar jamyā. pachī rājābhāīne ghare padhāryā tyāṁ jamarūkh jamyā ne tenā hṛdayamāṁ caraṇāravind āpyāṁ. pachī Mahārāj ghoḍīe caḍī kāṭhīonā savār tathā sādhu, brahmacārī sahit ekadam tyānthī nīkaḷyā. vaikuṇṭhānand nāme karīne brahmacārī tathā śūnyātītānand nāmanā sādhue Mahārāj sāru bhāre bhāt tathā dāḷ, pūrī tathā bājarā tathā ghaunī bāṭīo, rīṅgaṇāno oḷo ne goras e sarve bheguṁ līdheluṁ hatuṁ.
+
+Pachī Mahārāj ekadam nehaḍā gāmanā āmbā, rastāthī dakṣiṇādā che te nīce birājamān thayā. tyāṁ te banne sādhu bhegā pahoñcyā. tyāṁ ek māḷīe Mahārāj vāste khāṭalo bichāvyo. te upar Mahārāj birājamān thayā. ane tyāṁ ghaḍī ek poḍhyā. pachī sarvene miṣṭān pīrasī jamavā besāryā. ane Mahārāj paṇ nāhī jamavā beṭhā. te vakhat śūnyātītānandasvāmī tathā vaikuṇṭhānandasvāmīe sarva sāmān mahārājanī pāse mūkyo. pachī Mahārāj jamyā ane jamīne nityānandasvāmī tathā surā khācar, vastā khācar, mokā khācar, puñjājī, lādhā ṭhakkar vigerene prasādī āpī. ane te sādhune prasādī āpī maḷyā. ne potāno paheravāno tamām pośāk te banne sādhuone āpī caraṇāravind āpyāṁ. tyāṁ becar cāvaḍo bhegā pahoñcyā tene paṇ ek vāṅkāneranī pacheḍī āpī, caraṇāravind āpī, vakhāṇ karyāṁ ne pachī svār thayā.
+
+## Mahārāj khopāḷānī vāve thāḷ jamyā
+
+Pachī kahe je, “je bhegā pahañco te amārī bhegā āvajo. amāre āj ne āj Gaḍhaḍā pahoñcavuṁ che.” pachī Mahārāj ekadam ghoḍīe caḍīne cālī nīkaḷyā. te divas be kalāk rahyo tyāre khopāḷe āvī vāv upar ūtaryā. tyāṁ jeṭho māṇiyo karīne haribhakta mahārājane page lāgī ūbho rahyo. tyāre Mahārāj kahe je, “amane bhūkh lāgī che, tem savārone paṇ lāgī haśe!” ne Mahārāj bhegā pandar savār, be sādhu ne pāñc pāḷā pahoñcyā hatā. nityānandasvāmī paṇ ghoḍīe caḍīne bhegā hatā. pachī śūnyātītānandasvāmī tathā vaikuṇṭhānandasvāmī kahe je, “he Mahārāj! amārī pāse bāṭīo, oḷo ne goras e traṇ vānāṁ che.” te sāmbhaḷī Mahārāj te santonī upar ghaṇuṁ rājī thayā.
+
+Pachī khopāḷānā pādaramāṁ āvelī vāvanā matavālā(oṭalā) upar jamavā beṭhā. tyāṁ gāmamānthī jeṭho māṇiyo goras, roṭalā, talagoḷ laī āvī sarvene jamāḍyā. te vakhat jīvo khācar tathā ek savār te paṇ tyāṁ āvī pahoñcyā. pachī jeṭhā māṇiyāe mahārājane rāt rahevā tāṇ karī, paṇ Mahārāj kahe je, “gopīnāthajīnī āratī mor māre tyāṁ pahoñcavuṁ che.” em kahī Mahārāj hasyā ne kahe je, “jīvā khācar! tamāśo joyo ke? tamāruṁ tathā rājānuṁ dhāryuṁ thāy che ke amāruṁ dhāryuṁ thāy che?”
+
+Pachī jīvo khācar kahe, “Mahārāj! tamāruṁ dhāryuṁ thāy che, paṇ ā duṣṭa jīv duṣṭatā karyā vinā raheto nathī. ām, anādi kāḷathī cālyuṁ āve che. jīvanī bhūl te khaḍ khādhānī che. tame bhagavān ne vaḷī adhamauddhāraṇ cho, te māph karo.” em kahī jīvo khācar dilagīr thayā. pachī mahārāje tene caraṇāravind āpyāṁ.||126||

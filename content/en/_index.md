@@ -17,7 +17,7 @@ layout: hextra-home
 
 <div class="hx:mt-4 hx:mb-6">
 {{< hextra/hero-subtitle >}}
-  Digital library of sacred Swaminarayan scriptures — read Vachnamrut, Bhakta Chintamani, Hari Smruti, Shriharilila Kalpataru, and Bal Charitra in Romanized (IAST) English transliteration and Gujarati, with instant book-scoped search.
+  Digital library of sacred Swaminarayan scriptures — read Vachnamrut, Bhakta Chintamani, Hari Smruti, Shriharilila Kalpataru, Bal Charitra, and Shriji Maharajna Charitro in Romanized (IAST) English transliteration and Gujarati, with instant book-scoped search.
 {{< /hextra/hero-subtitle >}}
 </div>
 
@@ -27,6 +27,7 @@ layout: hextra-home
   {{< hextra/hero-button text="Read Hari Smruti" link="hari-smruti" >}}
   {{< hextra/hero-button text="Read Shriharilila Kalpataru" link="shriharilila-kalpataru" >}}
   {{< hextra/hero-button text="Read Bal Charitra" link="bal-charitra" >}}
+  {{< hextra/hero-button text="Read Shriji Maharajna Charitro" link="shriji-maharajna-charitro" >}}
 </div>
 {{< /hextra/hero-container >}}
 
@@ -36,4 +37,5 @@ layout: hextra-home
   {{< card link="hari-smruti" title="Hari Smruti (7 Prakrans)" subtitle="Composed by Sadguru Niṣkuḷānand Muni — all 7 Cintāmaṇi Prakrans in IAST transliteration with instant search." icon="sparkles" >}}
   {{< card link="shriharilila-kalpataru" title="Shriharilila Kalpataru (12 Skandhas, 648 Adhyāyas)" subtitle="Composed by Ādi Ācārya Śrī Raghuvīrajī Mahārāj — Parts 1–4 merged complete, with Sanskrit verses and Gujarati translation in IAST." icon="library" >}}
   {{< card link="bal-charitra" title="Bal Charitra (101 Adhyāyas)" subtitle="Composed by Sadguru Bhūmānand Svāmī — all 101 Adhyāyas of Śrīhari's childhood līlās, vanavicharaṇ, and Caraṇ-Cihna in English translation." icon="sparkles" >}}
+  {{< card link="shriji-maharajna-charitro" title="Shriji Maharajna Charitro (498 Events)" subtitle="Composed by Sadguru Śrī Paramacaitanyānandasvāmī — 252 Caritras and 246 Prasādisthān sites of Gaḍhapur with exact location guides in IAST." icon="book-open" >}}
 {{< /cards >}}
